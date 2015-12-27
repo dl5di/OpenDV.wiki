@@ -20,7 +20,7 @@ DExtra	                -UDP, 30001	        -DExtra gateway and reflector linking
 
 DCS	               -UDP, 30051-30059	-DCS gateway and reflector linking, also used by DCS_LINK if enabled.
 
-D-Plus	               -UDP, 20001-20009	-D-Plus gateway and reflector linking
+D-Plus	               -UDP/TCP, 20001-20009	-D-Plus gateway and reflector linking (both UDP and TCP)
 
 CCS	               -UDP, 30061-30065	-CCS callsign or repeater routing
 
