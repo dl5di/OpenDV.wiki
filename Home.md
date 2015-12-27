@@ -12,4 +12,6 @@ This software is a compilation of two major projects the ircDDB Gateway and the 
 * ircDDB Gateway
 G4KLX ircDDB Gateway package. This program when used with either an Icom ID-RP2C based repeater stack or one or more homebrew repeaters (pc repeater controller)
 * (pc repeater controller) better named the AnalogueRepeater, DStarRepeater, DummyRepeater (sound card, dummy, GMSK modem, DV-RPTR modem, and DVAP)
-PC-based repeater controllers that are able to provide analogue, D-Star or combined repeater controlling 
+PC-based repeater controllers that are able to provide analogue, D-Star or combined repeater controlling
+
+The software package comes as a pre-compiled binary or via the source code on this project page. The code will run on on intel CPU as well as ARM found in raspberry systems. Additionally the project code can be compiled for Microsoft Windows or Linux systems.
