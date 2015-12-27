@@ -12,7 +12,7 @@ Most people will only need to port forward a small subset, typically:
 
 **Name	        Type and Port Number	Description**
 
-G2 Routing	-UDP, 40000	        -For callsign and repeater routing
+Native D-STAR Routing	-UDP, 40000	        -For callsign, STARnet Digital Groups, and repeater routing
 
 DExtra	        -UDP, 30001	        -DExtra gateway and reflector linking, also used by DEXTRA_LINK if enabled.
 
@@ -21,8 +21,6 @@ DCS	        -UDP, 30051-30059	-DCS gateway and reflector linking, also used by D
 D-Plus	        -UDP, 20001-20009	-D-Plus gateway and reflector linking
 
 CCS	        -UDP, 30061-30065	-CCS callsign or repeater routing
-
-G2 Routing	-UDP, 40000	        -For callsign and repeater routing
 
 Remote Control	-UDP, [you choose]       -For the remote control protocol
 
