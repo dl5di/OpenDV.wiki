@@ -17,6 +17,46 @@ In order to use the ircDDB Gateway or StarNET Server fully, it needs to be regis
 
 Audio routing via CCS is available to all gateways and has no restrictions on its use.
 
+## Install Package (Linux)
+
+### Debian
+    cd /tmp
+    wget http://repo1.ham-digital.net/debian/dl5di.pk 
+    sudo apt-key add dl5di.pk 
+    cd ~
+    sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
+    sudo apt-get update 
+    sudo apt-get upgrade 
+
+
+## Build Code from Source
+
+### Install Dependency
+
+### Debian 
+
+    sudo apt-get update 
+    sudo apt-get upgrade 
+    sudo apt-get install build-essential libwxgtk2.8-dev portaudio19-dev python-serial wiringPi libusb-1.0-0-dev chkconfig
+
+To pull for the first time
+
+    git clone https://github.com/dl5di/OpenDV.git
+
+To update to latest code
+
+    cd ~/OpenDV
+    git pull
+
+Compile
+
+    cd ~/OpenDV/ircDDBGateway
+    make
+    sudo make install
+
+
+
+
 
 
 
