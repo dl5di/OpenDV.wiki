@@ -1,0 +1,15 @@
+**Welcome to the OpenDV wiki!**
+
+This attempts to document the project and update the original documentation from the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info), and the [pcrepeatercontroller Yahoo! group](https://groups.yahoo.com/neo/groups/pcrepeatercontroller/info)
+
+
+**Support **
+please see the Yahoo! users group email reflectors. for peer-support. this page attempts to document most of the FAQ and getting started documents.
+
+**What is the OpenDV software project?**
+
+This software is a compilation of two major projects the ircDDB Gateway and the PC-Repeater Controller software's.
+* ircDDB Gateway
+G4KLX ircDDB Gateway package. This program when used with either an Icom ID-RP2C based repeater stack or one or more homebrew repeaters (pc repeater controller)
+* (pc repeater controller) better named the AnalogueRepeater, DStarRepeater, DummyRepeater (sound card, dummy, GMSK modem, DV-RPTR modem, and DVAP)
+PC-based repeater controllers that are able to provide analogue, D-Star or combined repeater controlling 
