@@ -56,10 +56,7 @@ There are binary files for windows available from the files section of the [ircD
 # Next Steps
 
 ## Call Routing Registration
-In order to use the ircDDB Gateway or StarNET Server fully, it needs to be registered with, and logged into, the ircDDB network. This network is only available to properly licensed repeaters, which in most countries also implies the issuing of a special permit and maybe a special callsign for the gateway also. Once this has been issued register with the ircDDB network via http://regsrv.ircddb.net and follow the instructions on that page. In the USA a club callsign is required for the gateway and repeaters.
-
-Audio routing via CCS is available to all gateways and has no restrictions on its use.
-
+In order to use the ircDDB Gateway or StarNET Server fully, it needs to be registered with, and logged into, a call routing network. Audio routing via CCS is available to all gateways and has no restrictions on its use.
 
 * Configure [Call Routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing)
 * [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
