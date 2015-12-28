@@ -1,5 +1,5 @@
 # Overview
-The ircDDB gateway software facilitates linking nodes/repeaters together locally and through the Internet utilizing callsigns for routing of traffic.
+The ircDDB gateway software facilitates linking nodes/repeaters together locally and through the Internet utilizing callsigns for routing of traffic. [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info)
 
 The gateway provides access to the ircDDB network to allow for real-time callsign and repeater routing via [ircDDB and CCS](https://github.com/dl5di/OpenDV/wiki/Call-Routing-CSS-ircDDB), as well as linking to [DExtra, DCS, and D-Plus reflectors](https://github.com/dl5di/OpenDV/wiki/Gateway-Linking---Reflectors). 
 
@@ -56,10 +56,14 @@ Compile
     make
     sudo make install
 
+## Binary for Windows32
+
+There are binary files for windows available from the files section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
 
 ## Next Steps
 
 [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
+
 
 
 
