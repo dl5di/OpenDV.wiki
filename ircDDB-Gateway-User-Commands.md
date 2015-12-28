@@ -1,3 +1,5 @@
+This document is intended to provide details for SysOP's to share with your users. This page is not intended to replace localized repeater documentation.
+
 this is a mess clean it up
 
 The act of linking or unlinking to a reflector will usually cause the gateway to generate a voice
