@@ -12,13 +12,6 @@ Additionally [dashboards](https://github.com/dl5di/OpenDV/wiki/Gateway-Dashboard
 ## Hardware
 The ircDDB Gateway is designed to be used both with the repeaters based on non-Icom hardware (homebrew repeaters or PC-Repeater software packages as part of this project), and also with Icom repeater hardware (ID-RP2C, IP-RP2000VC etc). This software is not a replacement per-say of the Icom RS-RP2C (G2) software but a open alternative to the software. Indeed it is possible to run a system with the gateway that contains a combination of both Icom and homebrew hardware in almost any permutation.
 
-## ircDDB Registration
-burb about what is ircDDB Call routing
-
-In order to use the ircDDB Gateway or StarNET Server fully, it needs to be registered with, and logged into, the ircDDB network. This network is only available to properly licensed repeaters, which in most countries also implies the issuing of a special permit and maybe a special callsign for the gateway also. Once this has been issued register with the ircDDB network via http://regsrv.ircddb.net and follow the instructions on that page. In the USA a club callsign is required for the gateway and repeaters.
-
-Audio routing via CCS is available to all gateways and has no restrictions on its use.
-
 ## Install Package (Linux)
 
 ### Debian
@@ -60,7 +53,14 @@ Compile
 
 There are binary files for windows available from the files section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
 
-## Next Steps
+# Next Steps
+
+## Call Routing Registration
+In order to use the ircDDB Gateway or StarNET Server fully, it needs to be registered with, and logged into, the ircDDB network. This network is only available to properly licensed repeaters, which in most countries also implies the issuing of a special permit and maybe a special callsign for the gateway also. Once this has been issued register with the ircDDB network via http://regsrv.ircddb.net and follow the instructions on that page. In the USA a club callsign is required for the gateway and repeaters.
+
+Audio routing via CCS is available to all gateways and has no restrictions on its use.
+
+
 * Configure [Call Routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing)
 * [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
 
