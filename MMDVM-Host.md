@@ -31,4 +31,10 @@ Compile
 
     cd ~/OpenDV/MMDVMHost
     make
-    sudo make install
+
+## Usage
+
+Usage: MMDVMHost \<conf file\>
+
+    ./MMDVMHost
+
