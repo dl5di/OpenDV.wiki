@@ -13,3 +13,22 @@ The analogue output has very similar requirements to the input filtering with th
 providing an inverted output if needed. The extra output can be used to drive a LED which is used by the modem to indicate that an incoming signal is being decoded.
 
 [a dedicated Yahoo! group for MMDVM](https://groups.yahoo.com/neo/groups/mmdvm/info)
+
+
+## Build Code from Source
+
+To pull for the first time
+
+    cd ~
+    git clone https://github.com/dl5di/OpenDV.git
+
+To update to latest code
+
+    cd ~
+    git pull
+
+Compile
+
+    cd ~/OpenDV/MMDVMHost
+    make
+    sudo make install
