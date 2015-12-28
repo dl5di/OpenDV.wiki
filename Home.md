@@ -15,3 +15,9 @@ G4KLX ircDDB Gateway package. This program when used with either an Icom ID-RP2C
 PC-based repeater controllers that are able to provide analogue, D-Star or combined repeater controlling
 
 The software package comes as a pre-compiled binary or via the source code on this project page. The code will run on on intel CPU as well as ARM found in raspberry systems. Additionally the project code can be compiled for Microsoft Windows or Linux systems.
+
+
+This software is for use on amateur radio networks only. Its use on commercial networks is strictly prohibited
+
+The software is the work of a few but mostly we have to thank the following...
+Copyright (C) 2015 by Jonathan Naylor, G4KLX
