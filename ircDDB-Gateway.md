@@ -61,8 +61,8 @@ Compile
 There are binary files for windows available from the files section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
 
 ## Next Steps
-
-[Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
+* Configure [Call Routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing)
+* [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
 
 
 
