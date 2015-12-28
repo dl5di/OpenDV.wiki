@@ -22,4 +22,22 @@ http://dcs.xreflector.net/repeaterreg.html
 ### QuadNet
 [QuadNet](https://groups.yahoo.com/neo/groups/QuadNet_ircDDB_Open_Network/info)
 
-Point your IRC chat client to rr.openquad.net, Port 9007
+Please use our round robbin name for your server.
+
+    rr.openquad.net
+
+Username is your repeater callsign, and password is left blank.
+
+    /etc/ircddbgateway:
+    ircddbHostname=rr.openquad.net
+    ircddbUsername= your-call
+    ircddbPassword=
+
+If your callsign starts with a number put the letter r in front so it would look like this for the call 2e0zzz
+ 
+    /etc/ircddbgateway:
+    ircddbHostname=rr.openquad.net
+    ircddbUsername= r2e0zzz
+    ircddbPassword=
+
+Support Point your IRC chat client to rr.openquad.net, Port 9007
