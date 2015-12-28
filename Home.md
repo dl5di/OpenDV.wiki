@@ -20,4 +20,5 @@ The software package comes as a pre-compiled binary or via the source code on th
 This software is for use on amateur radio networks only. Its use on commercial networks is strictly prohibited
 
 The software is the work of a few but mostly we have to thank the following...
+
 Copyright (C) 2015 by Jonathan Naylor, G4KLX
