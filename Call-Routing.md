@@ -1,6 +1,13 @@
 ### ircDDB
 
-stuff here
+[ircDDB main page](http://www.ircddb.net/)
+
+[ircDDB Documentation Page](http://db0fhn.efi.fh-nuernberg.de/doku.php?id=projects:dstar:ircddb)
+
+* IRC-Server: group2-irc.ircddb.net  for gateways in North America
+* IRC-Server: group1-irc.ircddb.net  for gateways in all other countries
+
+ Support at IRC channel #ircddb on Freenode (http://freenode.net) IRC-network
 
 ### CCS
 The use of CCS callsign and repeater routing is considerably different from that used by ircDDB which
@@ -14,3 +21,5 @@ http://dcs.xreflector.net/repeaterreg.html
 
 ### QuadNet
 [QuadNet](https://groups.yahoo.com/neo/groups/QuadNet_ircDDB_Open_Network/info)
+
+Point your IRC chat client to rr.openquad.net, Port 9007
