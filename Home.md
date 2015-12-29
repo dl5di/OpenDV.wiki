@@ -4,7 +4,7 @@ This attempts to document the project and update the original documentation from
 
 
 **Support **
-please see the Yahoo! users group email reflectors. for peer-support. this page attempts to document most of the FAQ and getting started documents.
+please see the Yahoo! users group email reflectors. for peer-support. this page attempts to document most of the FAQ and getting started documents. Tips for [error reporting](https://github.com/dl5di/OpenDV/wiki/Error-Bugs-and-Debugging)
 
 **What is the OpenDV software project?**
 
