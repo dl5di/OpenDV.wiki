@@ -4,11 +4,11 @@ If you find, or think you have found, a bug within the software distributed via 
 
 2. Find the log file for the software involved. If you have logging disabled then enable it and recreate the problem. The log file is usually the key to finding a bug, and the complete log file is needed as it contains information about the configuration of the software. It is possible that you may have to supply other log files in due course so don't throw them away. 
 
-    reminder of where these logs are
-    ircddbgatewayconfig [-confdir directory] [config name]
-    by default logs will be set in /var/log
-    logs will be named something like ircDDBGateway-YYYY-MM-DD.log
-
 3. If the problem is that you cannot link to a reflector, for example, then please ensure that the reflector is running. The fault may not be at your end. 
 
 If you have fulfilled these requirements then send your bug report to the appropriate group. Use pcrepeatercontroller for Repeater software and ircDDBGateway for the gateway and associated programs.
+
+     reminder of where these logs are
+     ircddbgatewayconfig [-confdir directory] [config name]
+     by default logs will be set in /var/log
+     logs will be named something like ircDDBGateway-YYYY-MM-DD.log
