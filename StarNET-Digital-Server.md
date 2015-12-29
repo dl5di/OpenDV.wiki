@@ -9,3 +9,26 @@ users’ home directory under Windows, but this location may be overridden by th
     StarNetServer.exe [-nolog] [-gui] [-logdir directory] [-confdir directory]
     starnetserver [-nolog] [-gui] [-logdir directory] [-confdir directory]
     starnetserverd [-daemon] [-nolog] [-logdir directory] [-confdir directory]
+
+
+To setup a STARnet Digital server is easy:
+
+Your gateway must be registered at http://regsrv.ircddb.net/index.htm
+
+Register a user terminal for your Group on USROOT (This can be any callsign that is registered at USROOT) through your local USROOT connected gateway. This is necessary since Icom G2 and G4ULF gateways check USROOT database to authorize transmissions.
+
+    Currently the USTrust allows calls of STNnnn where n is 0-9 example STN123
+    there is currently not a list of central registered numbers suggest using this tool LINK
+    not all trust registration servers will allow you to register a call like this
+    suggested that when you register that you place a real callsign with your name
+    
+Start the ircddbgatewayconfig in GUI mode.
+Goto the ircDDB tab and insert your Gateway’s ircDDB Username/Password
+
+Goto the STARnet 1 tab and select Band (A, B, C, D) to create the virtual repeater on the gateway, put the user terminal callsign in the space provided
+
+ADD MORE INFO - PAGE NOT DONE
+
+
+http://k7ve.org/blog/2011/04/starnet-digital/
+https://m0zzm.wordpress.com/2013/12/31/starnet-digital-faqs/
