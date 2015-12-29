@@ -18,7 +18,7 @@ Your gateway must be registered at http://regsrv.ircddb.net/index.htm
 Register a user terminal for your Group on USROOT (This can be any callsign that is registered at USROOT) through your local USROOT connected gateway. This is necessary since Icom G2 and G4ULF gateways check USROOT database to authorize transmissions.
 
     Currently the USTrust allows calls of STNnnn where n is 0-9 example STN123
-    there is currently not a list of central registered numbers suggest using this tool LINK
+    there is currently not a list of central registered numbers suggest using this tool http://query.ke5bms.com/index.php
     not all trust registration servers will allow you to register a call like this
     suggested that when you register that you place a real callsign with your name
     
