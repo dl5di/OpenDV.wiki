@@ -6,6 +6,8 @@ But when a server attempts to connect into your system using a special port, you
  
 If you like to link into XRF reflectors, you may find linking out to them won't work if you haven't done port forwarding for UDP 30001.
 
+The DCS and DExtra ports ate only used if DCS_LINK or DEXTRA_LINK are used within a group, otherwise it is not used. The Remote Control protocol is disabled by default and does not have a default port number. If the Remote Control protocol is used then the appropriate port number will have to be opened on the firewall/router.
+
 Table needs cleaned up**
 
 Most people will only need to port forward a small subset, typically:
