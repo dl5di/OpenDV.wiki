@@ -30,6 +30,45 @@ now you need to enter your username and password - if your a repeater or club ca
 
 save and close the settings with file save, restart ircDDB Gateway 
 
+
+## QuadNet
+OpenQuad/QuadNet are documented here please see the following for details [Who/What is Quadnet?](http://openquad.net/node/4)
+
+### Support
+
+Support Point your IRC chat client to rr.openquad.net, Port 9007
+
+[QuadNet](https://groups.yahoo.com/neo/groups/QuadNet_ircDDB_Open_Network/info)
+
+[HomePage](http://openquad.net/)
+
+Username is your repeater callsign, and password is left blank.
+
+    /etc/ircddbgateway:
+    ircddbHostname=rr.openquad.net
+    ircddbUsername= your-call
+    ircddbPassword=
+
+If your callsign starts with a number put the letter r in front so it would look like this for the call 2e0zzz
+ 
+    /etc/ircddbgateway:
+    ircddbHostname=rr.openquad.net
+    ircddbUsername= r2e0zzz
+    ircddbPassword=
+
+### Configuration on ircDDB Gateway
+Configuration is done on the main ircDDB Gateway configuration program via GUI. There is a tab titled 'ircDDB' to start the configuration program
+
+    sudo ircddbgatewayconfig
+
+click the arrow button next to the Repeater1 tab till you reach the ircDDB tab. change the ircDDB disabled to enabled and choose the appropriate host-name for ircDDB (notice that you can not use Quadnet and ircDDB simultaneously)
+    
+    rr.openquad.net
+
+now you need to enter your username and password - see above for notes on this
+
+save and close the settings with file save, restart ircDDB Gateway 
+
 ## Callsign Communication System
 
 information here scraped from https://sites.google.com/site/darathursdaynite/d-star/d-star-ccs7-whats-that
@@ -83,41 +122,3 @@ Advantages:
 
 ### Configuration on ircDDB Gateway
 
-
-## QuadNet
-OpenQuad/QuadNet are documented here please see the following for details [Who/What is Quadnet?](http://openquad.net/node/4)
-
-### Support
-
-Support Point your IRC chat client to rr.openquad.net, Port 9007
-
-[QuadNet](https://groups.yahoo.com/neo/groups/QuadNet_ircDDB_Open_Network/info)
-
-[HomePage](http://openquad.net/)
-
-Username is your repeater callsign, and password is left blank.
-
-    /etc/ircddbgateway:
-    ircddbHostname=rr.openquad.net
-    ircddbUsername= your-call
-    ircddbPassword=
-
-If your callsign starts with a number put the letter r in front so it would look like this for the call 2e0zzz
- 
-    /etc/ircddbgateway:
-    ircddbHostname=rr.openquad.net
-    ircddbUsername= r2e0zzz
-    ircddbPassword=
-
-### Configuration on ircDDB Gateway
-Configuration is done on the main ircDDB Gateway configuration program via GUI. There is a tab titled 'ircDDB' to start the configuration program
-
-    sudo ircddbgatewayconfig
-
-click the arrow button next to the Repeater1 tab till you reach the ircDDB tab. change the ircDDB disabled to enabled and choose the appropriate host-name for ircDDB (notice that you can not use Quadnet and ircDDB simultaneously)
-    
-    rr.openquad.net
-
-now you need to enter your username and password - see above for notes on this
-
-save and close the settings with file save, restart ircDDB Gateway 
