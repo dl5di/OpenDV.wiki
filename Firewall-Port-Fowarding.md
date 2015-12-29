@@ -8,24 +8,15 @@ If you like to link into XRF reflectors, you may find linking out to them won't 
 
 The DCS and DExtra ports ate only used if DCS_LINK or DEXTRA_LINK are used within a group, otherwise it is not used. The Remote Control protocol is disabled by default and does not have a default port number. If the Remote Control protocol is used then the appropriate port number will have to be opened on the firewall/router.
 
-Table needs cleaned up**
-
 Most people will only need to port forward a small subset, typically:
 
-**Name	                Type and Port Number	Description**
-
-Digital Voice Routing	-UDP, 40000	        -For callsign, STARnet Digital Groups, and repeater routing
-
-Digital Data Routing    -TCP, 40001             -For routing Ethernet packets over D-STAR (mostly TCP/IP)
-
-DExtra	                -UDP, 30001	        -DExtra gateway and reflector linking, also used by DEXTRA_LINK if enabled.
-
-DCS	               -UDP, 30051-30059	-DCS gateway and reflector linking, also used by DCS_LINK if enabled.
-
-D-Plus	               -UDP/TCP, 20001-20009	-D-Plus gateway and reflector linking (both UDP and TCP)
-
-CCS	               -UDP, 30061-30065	-CCS callsign or repeater routing
-
-Remote Control	       -UDP, [you choose]       -For the remote control protocol
+    Name	              Type and Port Number	Description
+    Digital Voice Routing UDP, 40000	        -For callsign, STARnet Digital Groups, and repeater routing
+    Digital Data Routing  TCP, 40001            -For routing Ethernet packets over D-STAR (mostly TCP/IP)
+    DExtra	              UDP, 30001	        -DExtra gateway and reflector linking, also used by DEXTRA_LINK
+    DCS	                  UDP, 30051-30059	    -DCS gateway and reflector linking, also used by DCS_LINK if enabled.
+    D-Plus	              UDP/TCP, 20001-20009	-D-Plus gateway and reflector linking (both UDP and TCP)
+    CCS	                  UDP, 30061-30065	    -CCS callsign or repeater routing
+    Remote Control	      UDP, [you choose]     -For the remote control protocol
 
 
