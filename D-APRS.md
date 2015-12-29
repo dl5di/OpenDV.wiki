@@ -11,3 +11,5 @@ The result is a fork of of the small TextTransmit utility named [APRSTransmit](h
 I pushed everything to my OpenDV fork on github. Sorry, no binaries : compiling should be easy.
 Next would (and probably) be a daemon that takes data from APRSIS within a certaain range of a given repeater and feeds it to the gateway.
 Geoffrey F4FXL / KC3FRA
+
+    git clone https://github.com/F4FXL/OpenDV.git F4FXLOpenDV
