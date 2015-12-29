@@ -13,3 +13,5 @@ Next would (and probably) be a daemon that takes data from APRSIS within a certa
 Geoffrey F4FXL / KC3FRA
 
     git clone https://github.com/F4FXL/OpenDV.git F4FXLOpenDV
+    cd /F4FXLOpenDV/ircDDBGateway
+    make
