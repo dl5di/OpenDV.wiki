@@ -12,3 +12,4 @@ If you have fulfilled these requirements then send your bug report to the approp
      ircddbgatewayconfig [-confdir directory] [config name]
      by default logs will be set in /var/log
      logs will be named something like ircDDBGateway-YYYY-MM-DD.log
+     if you are running stuff as just 'sudo blah' it could also be in the /root (home)
