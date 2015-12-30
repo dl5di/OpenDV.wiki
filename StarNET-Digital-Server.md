@@ -27,7 +27,10 @@ Register a user terminal for your Group on USROOT (This can be any callsign that
 Start the ircddbgatewayconfig in GUI mode.
 Goto the ircDDB tab and insert your Gateway’s ircDDB Username/Password
 
-Goto the STARnet 1 tab and select Band (A, B, C, D) to create the virtual repeater on the gateway, put the user terminal callsign in the space provided
+Goto the STARnet 1 tab and select Band (A, B, C, D) to create the virtual repeater on the gateway, put the user terminal (STNxxx) call-sign in the space provided
+
+As originally designed you would have only a group callsign, e.g. STN000 or 'STN000 A', then when you wanted to logout you would put 'LOGOFF' in the 20 character comment while the group call was in UR -- but people were used to the DPLUS 'unlink' command, so Jonathan added a logoff callsign, so you can also create a 'callsign' for logging off, e.g.  'STN000 X' which can be put into the UR field to LOGOFF the group.
+
 
 ADD MORE INFO - PAGE NOT DONE
 
