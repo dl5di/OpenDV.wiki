@@ -46,6 +46,7 @@ To update to latest code
 Compile
 
     cd ~/OpenDV/ircDDBGateway
+    echo you may need a 'make clean' if upgrading to latest code from a previous compile
     make
     sudo make install
 
