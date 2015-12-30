@@ -1,3 +1,5 @@
+For details on StarNET a video series explains its functions and use https://www.youtube.com/user/STARnetVids
+
 The ircDDB Gateway includes five STARnet Digital groups, however if a dedicated STARnet Digital server is required, which includes no support for repeater hardware or software, and allows up to fifteen groups, then this is the program to use.
 On Windows the gateway program is named StarNetServer.exe and is a GUI based program, as is the Linux version which is named starnetserver. Also on Linux is a program named starnetserverd which is a command line version of the repeater.
 The -daemon command line switch is used on the command line version to put the program into the background, and to disassociate it from the controlling terminal. The program will return immediately, but using the ps command will show that it is running in the background. 
@@ -11,11 +13,11 @@ users’ home directory under Windows, but this location may be overridden by th
     starnetserverd [-daemon] [-nolog] [-logdir directory] [-confdir directory]
 
 
-To setup a STARnet Digital server is easy:
+### To setup a STARnet Digital
 
 Your gateway must be registered at http://regsrv.ircddb.net/index.htm
 
-Register a user terminal for your Group on USROOT (This can be any callsign that is registered at USROOT) through your local USROOT connected gateway. This is necessary since Icom G2 and G4ULF gateways check USROOT database to authorize transmissions.
+Register a user terminal for your Group on USROOT (This can be any callsign that is registered at USROOT) through your local USROOT connected gateway. This is necessary since Icom G2 and G4ULF gateways check USROOT database to authorize transmissions.You may use any registered call but for ease of use its recommended to use STNxxx calls
 
     Currently the USTrust allows calls of STNnnn where n is 0-9 example STN123
     there is currently not a list of central registered numbers suggest using this tool http://query.ke5bms.com/index.php
@@ -31,4 +33,5 @@ ADD MORE INFO - PAGE NOT DONE
 
 
 http://k7ve.org/blog/2011/04/starnet-digital/
+
 https://m0zzm.wordpress.com/2013/12/31/starnet-digital-faqs/
