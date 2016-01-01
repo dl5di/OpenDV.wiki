@@ -12,7 +12,7 @@ Additionally [dashboards](https://github.com/dl5di/OpenDV/wiki/Gateway-Dashboard
 ## Hardware
 The ircDDB Gateway is designed to be used both with the repeaters based on non-Icom hardware (homebrew repeaters or PC-Repeater software packages as part of this project), and also with Icom repeater hardware (ID-RP2C, IP-RP2000VC etc). This software is not a replacement per-say of the Icom RS-RP2C (G2) software but a open alternative to the software. Indeed it is possible to run a system with the gateway that contains a combination of both Icom and homebrew hardware in almost any permutation.
 
-## Install Package (Linux)
+## Install Package to rPi or debian
 
 ### Debian
     cd /tmp
@@ -23,16 +23,17 @@ The ircDDB Gateway is designed to be used both with the repeaters based on non-I
     sudo apt-get update 
     sudo apt-get upgrade 
 
-
-## Build Code from Source
-
 ### Install Dependency
 
-### Debian 
+The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used.
+
+### jesse / rPi
 
     sudo apt-get update 
     sudo apt-get upgrade 
     sudo apt-get install build-essential libwxgtk2.8-dev portaudio19-dev python-serial wiringPi libusb-1.0-0-dev chkconfig
+
+## Build Code from Source
 
 To pull for the first time
 
@@ -52,12 +53,12 @@ Compile
 
 ## Binary for Windows32
 
-There are binary files for windows available from the files section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
+There are binary files for windows available from the 'files' section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
 
 # Next Steps
 
 ## Call Routing Registration
-In order to use the ircDDB Gateway or StarNET Server fully, it needs to be registered with, and logged into, a call routing network. Audio routing via CCS is available to all gateways and has no restrictions on its use.
+In order to use the ircDDB Gateway or StarNET Server fully, it needs to be registered with, and logged into, a call routing network. Audio routing via CCS is available to all gateways and has no restrictions on its use. If you want use of the older DPlus reflectors your users will also need to have registration on the USTrust system.
 
 * Configure [Call Routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing)
 * [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
