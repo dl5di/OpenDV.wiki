@@ -1,6 +1,6 @@
 ircDDBGateway Supports multiple gateway linking and reflector linking to properly allow links inbound make sure your firewall ports are correctly configured to forward to the ircDDBGateway software.
 
-Additionally see the call routing lookup page and the [StarNET](https://github.com/dl5di/OpenDV/wiki/StarNET-Digital-Server)page
+Additionally see the [call routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing) lookup page and the [StarNET] (https://github.com/dl5di/OpenDV/wiki/StarNET-Digital-Server)page
 
 ircDDBGateway supports the following to make sure you have them all working just make sure your host-files are up to date. This can be done multiple ways and will not be covered here specifically. If you can not connect to a particular reflector its recommended that you contact the owner of the reflector or visit the reflector's website to find details for the host file that need updated or changed. Additionally if you run ircDDBGateway software on a "pre-built" image, its likely they maintain a update tool for this function.
 
