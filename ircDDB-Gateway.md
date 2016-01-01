@@ -1,7 +1,7 @@
 # Overview
 The ircDDB gateway software facilitates linking nodes/repeaters together locally and through the Internet utilizing callsigns for routing of traffic. [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info)
 
-The gateway provides access to the ircDDB network to allow for real-time [callsign](https://github.com/dl5di/OpenDV/wiki/Call-Routing) and repeater routing. as well as linking to [DExtra, DCS, and D-Plus reflectors](https://github.com/dl5di/OpenDV/wiki/Gateway-Linking---Reflectors). 
+The gateway provides access to the ircDDB network to allow for real-time [callsign routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing) and repeater routing. as well as linking to [DExtra, DCS, and D-Plus reflectors](https://github.com/dl5di/OpenDV/wiki/Gateway-Linking---Reflectors). 
 
 If D-Plus is enabled with the gateway then it authenticates itself with the official D-Plus server to ensure proper access to D-Plus reflectors and gateways. 
 
