@@ -4,6 +4,8 @@ Additionally see the [call routing](https://github.com/dl5di/OpenDV/wiki/Call-Ro
 
 ircDDBGateway supports the following to make sure you have them all working just make sure your host-files are up to date. This can be done multiple ways and will not be covered here specifically. If you can not connect to a particular reflector its recommended that you contact the owner of the reflector or visit the reflector's website to find details for the host file that need updated or changed. Additionally if you run ircDDBGateway software on a "pre-built" image, its likely they maintain a update tool for this function.
 
+ircDDBGateway can read custom *_Hosts.txt files placed in either the /root directory or /home/opendv user directory and use them instead of the defaults
+
 * DExtra X-Reflector
 
 XRFxxx - details http://www.va3uv.com/dextra.htm
