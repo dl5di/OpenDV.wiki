@@ -3,7 +3,7 @@ The ircDDB gateway software facilitates linking nodes/repeaters together locally
 
 The gateway provides access to the ircDDB network to allow for real-time [callsign routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing) and repeater routing. as well as linking to [DExtra, DCS, and D-Plus reflectors](https://github.com/dl5di/OpenDV/wiki/Gateway-Linking---Reflectors). Also the system works with the [StarNET linking/routing](https://github.com/dl5di/OpenDV/wiki/StarNET-Digital-Server)
 
-If D-Plus is enabled with the gateway then it authenticates itself with the official D-Plus server to ensure proper access to D-Plus reflectors and gateways. 
+If D-Plus is enabled with the gateway then it authenticates itself with the official D-Plus server (USTrust) to ensure proper access to D-Plus reflectors and gateways. 
 
 The gateway can interface to the [APRS](https://github.com/dl5di/OpenDV/wiki/D-APRS) network to pass on data from D-Star users who have GPS or GPS-A mode enabled on their radios, it may also be interfaced to the [D-RATS](https://github.com/dl5di/OpenDV/wiki/D-RATS) software. The gateway includes five servers which run alongside the gateway functionality. [STARnet Digital](https://github.com/dl5di/OpenDV/wiki/StarNET-Digital-Server), [ParrotController](https://github.com/dl5di/OpenDV/wiki/Parrot-Controller), [Time Server](https://github.com/dl5di/OpenDV/wiki/Time-Server), [Timer Controller](https://github.com/dl5di/OpenDV/wiki/Timer-Control) * List the others
 
