@@ -68,6 +68,7 @@ the following is to install a pre-compiled package that is tested typically thes
 
 To pull for the first time
 
+    cd ~
     git clone https://github.com/dl5di/OpenDV.git
 
 To update to latest code
