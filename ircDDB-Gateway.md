@@ -61,7 +61,7 @@ The following is not ideal but we will be force installing libwxgtk2.8 proceed a
 
 build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation provided a silly work around for now
 
-    mkdir /usr/lib/rpm/redhat/ && touch  /usr/lib/rpm/redhat/redhat-hardened-ld
+    mkdir /usr/lib/rpm/redhat/ && touch /usr/lib/rpm/redhat/redhat-hardened-ld
 
 ## Install pre-compiled Package to rPi or debian
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
