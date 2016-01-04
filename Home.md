@@ -1,6 +1,6 @@
 **Welcome to the OpenDV wiki!**
 
-This attempts to document the project and update the original documentation from the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info), and the [pcrepeatercontroller Yahoo! group](https://groups.yahoo.com/neo/groups/pcrepeatercontroller/info)
+This attempts to document the project and update the original documentation from the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info), and the [pcrepeatercontroller Yahoo! group](https://groups.yahoo.com/neo/groups/pcrepeatercontroller/info), and finally the [mmdvm Yahoo! group](https://groups.yahoo.com/neo/groups/mmdvm/info)
 
 
 **Support **
