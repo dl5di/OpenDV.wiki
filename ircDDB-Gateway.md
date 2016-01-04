@@ -53,9 +53,9 @@ The following is not ideal but we will be force installing libwxgtk2.8 proceed a
     sudo apt-get upgrade 
     sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev libwxgtk2.8-dev git
 
-### centos
+### centos 7
 
-### fedora
+### fedora 23
 
 ## Install pre-compiled Package to rPi or debian
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
