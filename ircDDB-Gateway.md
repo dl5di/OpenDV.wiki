@@ -28,7 +28,7 @@ The following is subjective to your system, if your building from source to a rP
     sudo apt-get upgrade 
     sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig git
 
-The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion
+The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion - note this is for 64bit systems you will need to adapt to your platform if needed.
 
     cd /tmp
     wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
@@ -62,7 +62,11 @@ the following is to install a pre-compiled package that is tested typically thes
     cd ~
     sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
     sudo apt-get update 
-    sudo apt-get upgrade 
+    sudo apt-get upgrade
+
+### centos
+
+### fedora
 
 ## Build Code from Source
 
