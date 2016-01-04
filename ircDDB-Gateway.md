@@ -59,6 +59,10 @@ The following is not ideal but we will be force installing libwxgtk2.8 proceed a
 
     sudo dnf install gcc-c++ portaudio-devel.x86_64 libusb-devel.x86_64 wxGTK-devel.x86_64
 
+build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation provided a silly work around for now
+
+    mkdir /usr/lib/rpm/redhat/ && touch  /usr/lib/rpm/redhat/redhat-hardened-ld
+
 ## Install pre-compiled Package to rPi or debian
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
 
@@ -85,7 +89,7 @@ To update to latest code
 Compile
 
     cd ~/OpenDV/ircDDBGateway
-    echo you may need a 'make clean' if upgrading to latest code from a previous compile
+    ## you may need a 'make clean' if upgrading to latest code from a previous compile
     make
     sudo make install
 
