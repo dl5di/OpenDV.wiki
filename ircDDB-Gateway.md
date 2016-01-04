@@ -14,7 +14,7 @@ The ircDDB Gateway is designed to be used both with the repeaters based on non-I
 
 ### Install Dependency
 
-The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used.
+The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used most places. The instructions assume a fresh install and has packages for source code building.
 
 ### raspberryPi-jesse
 
@@ -26,14 +26,14 @@ The following is subjective to your system, if your building from source to a rP
 
     sudo apt-get update 
     sudo apt-get upgrade 
-    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig 
+    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig git libwxgtk3.0-dev
      KRK working on this right now libwxgtk2.8-dev
 
 ### debian-ubuntu 14 and 15
 
     sudo apt-get update 
     sudo apt-get upgrade 
-    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev libwxgtk2.8-dev
+    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev libwxgtk2.8-dev git
 
 ## Install pre-compiled Package to rPi or debian
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
@@ -45,6 +45,7 @@ the following is to install a pre-compiled package that is tested typically thes
     sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
     sudo apt-get update 
     sudo apt-get upgrade 
+
 ## Build Code from Source
 
 To pull for the first time
