@@ -53,6 +53,10 @@ The following is not ideal but we will be force installing libwxgtk2.8 proceed a
     sudo apt-get upgrade 
     sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev libwxgtk2.8-dev git
 
+### centos
+
+### fedora
+
 ## Install pre-compiled Package to rPi or debian
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
 
@@ -63,10 +67,6 @@ the following is to install a pre-compiled package that is tested typically thes
     sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
     sudo apt-get update 
     sudo apt-get upgrade
-
-### centos
-
-### fedora
 
 ## Build Code from Source
 
