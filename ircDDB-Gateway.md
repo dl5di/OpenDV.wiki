@@ -12,9 +12,32 @@ Additionally [dashboards](https://github.com/dl5di/OpenDV/wiki/Gateway-Dashboard
 ## Hardware
 The ircDDB Gateway is designed to be used both with the repeaters based on non-Icom hardware (homebrew repeaters or PC-Repeater software packages as part of this project), and also with Icom repeater hardware (ID-RP2C, IP-RP2000VC etc). This software is not a replacement per-say of the Icom RS-RP2C (G2) software but a open alternative to the software. Indeed it is possible to run a system with the gateway that contains a combination of both Icom and homebrew hardware in almost any permutation.
 
-## Install Package to rPi or debian
+### Install Dependency
 
-### Debian
+The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used.
+
+### raspberryPi-jesse
+
+    sudo apt-get update 
+    sudo apt-get upgrade 
+    sudo apt-get install build-essential libwxgtk2.8-dev portaudio19-dev python-serial wiringPi libusb-1.0-0-dev chkconfig
+
+### debian-jesse
+
+    sudo apt-get update 
+    sudo apt-get upgrade 
+    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig 
+     KRK working on this right now libwxgtk2.8-dev
+
+### debian-ubuntu 14 and 15
+
+    sudo apt-get update 
+    sudo apt-get upgrade 
+    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev libwxgtk2.8-dev
+
+## Install pre-compiled Package to rPi or debian
+the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
+
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
     sudo apt-key add dl5di.pk 
@@ -22,17 +45,6 @@ The ircDDB Gateway is designed to be used both with the repeaters based on non-I
     sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
     sudo apt-get update 
     sudo apt-get upgrade 
-
-### Install Dependency
-
-The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used.
-
-### jesse / rPi
-
-    sudo apt-get update 
-    sudo apt-get upgrade 
-    sudo apt-get install build-essential libwxgtk2.8-dev portaudio19-dev python-serial wiringPi libusb-1.0-0-dev chkconfig
-
 ## Build Code from Source
 
 To pull for the first time
