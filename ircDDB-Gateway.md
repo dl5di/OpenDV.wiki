@@ -57,6 +57,8 @@ The following is not ideal but we will be force installing libwxgtk2.8 proceed a
 
 ### fedora 23
 
+    sudo dnf install gcc-c++ portaudio-devel.x86_64 libusb-devel.x86_64 wxGTK-devel.x86_64
+
 ## Install pre-compiled Package to rPi or debian
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
 
