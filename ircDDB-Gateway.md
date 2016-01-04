@@ -55,6 +55,10 @@ The following is not ideal but we will be force installing libwxgtk2.8 proceed a
 
 ### centos 7
 
+work in progress KRK
+
+    sudo yum install git gcc-c++ libusb-devel.x86_64
+
 ### fedora 23
 
     sudo dnf install gcc-c++ portaudio-devel.x86_64 libusb-devel.x86_64 wxGTK-devel.x86_64
