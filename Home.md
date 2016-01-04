@@ -15,7 +15,7 @@ G4KLX ircDDB Gateway package. This program when used with either an Icom ID-RP2C
 PC-based repeater controllers that are able to provide analogue, D-Star or combined repeater controlling
 * [MMDVM project](https://github.com/dl5di/OpenDV/wiki/MMDVM-Host), Multi-Mode Digital Voice Modem is a combined hardware and software development of a modem to handle all amateur digital voice modes and repeater controlling.
 
-The software package comes as a pre-compiled binary (via Yahoo! group) or via the source code on this project page. The code will run on on intel CPU as well as ARM found in raspberry systems. Additionally the project code can be compiled for Microsoft Windows or Linux systems.
+The software package comes as a pre-compiled binary (via Yahoo! group or deb/rpm repositories) or via the source code on this project page. The code will run on on intel CPU as well as ARM found in raspberry systems. Additionally the project code can be compiled for Microsoft Windows or Linux systems.
 
 
 This software is for use on amateur radio networks only. Its use on commercial networks is strictly prohibited
