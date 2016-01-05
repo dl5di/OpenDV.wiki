@@ -28,7 +28,7 @@ The following is subjective to your system, if your building from source to a rP
     sudo apt-get upgrade 
     sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig git 
 
-The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion - note this is for 64bit systems you will need to adapt to your platform if needed. the package libwxbase3.0-dev is the replacement for this.
+The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion - note this is for 64bit systems you will need to adapt to your platform if needed. the package libwxgtk3.0-dev is the replacement for this.
 
     cd /tmp
     wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
