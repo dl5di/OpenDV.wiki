@@ -19,6 +19,20 @@ There are binary files for windows available from the 'files' section of the [ir
 https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Release/
 https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
 
+## Binary for Linux
+
+###debian apt-get installer
+
+    cd /tmp
+    wget http://repo1.ham-digital.net/debian/dl5di.pk 
+    sudo apt-key add dl5di.pk     
+    cd ~
+    sudo curl http://repo1.ham-digital.net/debian/opendv.list -o /etc/apt/sources.list.d/opendv.list
+    ##alternative if it should not work:
+    #sudo curl http://download.prgm.org/dl5di-soft/opendv/repositories/debian/opendv.list -  o/etc/apt/sources.list.d/opendv.list
+    sudo apt-get update 
+    sudo apt-get install ircddbgateway
+
 ## Linux compile instructions
 
 The instructions assume a fresh install and has packages for source code building the dev packages. Only the rPi has pre-built binary's at this time otherwise you get to build some code!
@@ -28,6 +42,25 @@ The instructions assume a fresh install and has packages for source code buildin
     sudo apt-get update 
     sudo apt-get upgrade 
     sudo apt-get install git build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig
+
+legacy documentation wx2.8 dev
+
+    cd /tmp
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/wx2.8-headers_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-0_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxbase2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxbase2.8-0_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/wx-common_2.8.12.1-12_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/libj/libjpeg8/libjpeg8_8d1-2_amd64.deb
+    sudo dpkg -i libjpeg8_8d1-2_amd64.deb
+    sudo dpkg -i wx2.8-headers_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i libwxbase2.8-0_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i libwxbase2.8-dev_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i wx-common_2.8.12.1-12_amd64.deb
+    sudo dpkg -i libwxgtk2.8-0_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i libwxgtk2.8-dev_2.8.12.1+dfsg2-2_amd64.deb
+    sudo apt-get -f install
 
 ### centos 7
 
