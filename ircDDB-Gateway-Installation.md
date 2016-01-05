@@ -1,3 +1,10 @@
+This documents the install of the ircDDBGateway application, this page is a work in progress please provide feedback or issues to the yahoo group. 
+
+* [Windows Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation/_edit#binary-for-windows32)
+* [Linux Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation/_edit#binary-for-linux)
+* [raspberryPi Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation/_edit#raspberrypi)
+* [Development Builds](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#linux-compile-instructions)
+
 ## Binary for Windows32
 
 There are binary files for windows available from the 'files' section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
@@ -56,6 +63,16 @@ you need to enter the following command in addition:
 
     sed -i "s/enabled=1/enabled=0/g" /etc/yum.repos.d/ircddb.repo 
 
+### raspberryPi
+
+    cd /tmp
+    wget http://repo1.ham-digital.net/debian/dl5di.pk 
+    sudo apt-key add dl5di.pk     
+    cd ~
+    sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
+    sudo apt-get update 
+    sudo apt-get upgrade
+    sudo apt-get install ircddbgateway
 
 ## Linux compile instructions
 
@@ -102,26 +119,11 @@ build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation prov
 
     mkdir /usr/lib/rpm/redhat/ && touch /usr/lib/rpm/redhat/redhat-hardened-ld
 
-## raspberryPi
-
-### install rPi Pre-reqs
+### rPi
 
     sudo apt-get update 
     sudo apt-get upgrade 
     sudo apt-get install build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig python-serial wiringPi
-
-### Install pre-compiled Package to rPi
-the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary. or use the dev code below.
-
-    cd /tmp
-    wget http://repo1.ham-digital.net/debian/dl5di.pk 
-    sudo apt-key add dl5di.pk     
-    cd ~
-    sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
-    sudo apt-get update 
-    sudo apt-get upgrade
-    sudo apt-get install ircddbgateway
-
 
 ## Development - Build Code from Source
 
