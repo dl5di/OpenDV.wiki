@@ -22,4 +22,4 @@ This software is for use on amateur radio networks only. Its use on commercial n
 
 The software is the work of a few but mostly we have to thank the following...
 
-Copyright (C) 2015 by Jonathan Naylor, G4KLX
+Copyright (C) 2016 by Jonathan Naylor, G4KLX
