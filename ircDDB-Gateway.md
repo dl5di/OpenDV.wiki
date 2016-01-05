@@ -21,7 +21,7 @@ https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
 
 ## Binary for Linux
 
-###debian apt-get installer
+###debian apt
 
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
@@ -32,6 +32,16 @@ https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
     #sudo curl http://download.prgm.org/dl5di-soft/opendv/repositories/debian/opendv.list -  o/etc/apt/sources.list.d/opendv.list
     sudo apt-get update 
     sudo apt-get install ircddbgateway
+
+Later updates will be installed as usual by the following or apt-get system updates
+
+    sudo apt-get update
+    sudo apt-get upgrade ircddbgateway 
+
+In case of an issue you may easily step back to the version which was installed before:
+    
+    sudo apt-get downgrade ircddbgateway 
+
 
 ## Linux compile instructions
 
