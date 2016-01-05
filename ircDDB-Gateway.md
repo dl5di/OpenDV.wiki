@@ -21,7 +21,9 @@ https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
 
 ## Binary for Linux
 
-###debian apt
+
+###debian/ubuntu apt
+you may be required to install dependency's such as wx2.8 if so please see further down the page [debian dependency's](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway#debian-jesse-and-ubuntu-1415)
 
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
@@ -41,6 +43,29 @@ Later updates will be installed as usual by the following or apt-get system upda
 In case of an issue you may easily step back to the version which was installed before:
     
     sudo apt-get downgrade ircddbgateway 
+
+###fedora dnf
+
+###centos yum
+    
+    curl http://repo1.ham-digital.net/centos5/opendv.repo -o /etc/yum.repos.d/opendv.repo
+    yum clean expire-cache
+    yum install rpmforge-release 
+    yum clean expire-cache 
+    yum install ircddbgateway 
+
+Later updates will be installed as usual by
+
+    yum update ircddbgateway 
+
+In case of an issue you may easily step back to the version installed before:
+    
+    yum downgrade ircddbgateway 
+
+If you are upgrading an IcomG2 gateway with the ircDDB-add-on installed from a yum package,
+you need to enter the following command in addition:
+
+    sed -i "s/enabled=1/enabled=0/g" /etc/yum.repos.d/ircddb.repo 
 
 
 ## Linux compile instructions
@@ -75,6 +100,8 @@ legacy documentation wx2.8 dev
 ### centos 7
 
 work in progress KRK
+rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-5.noarch.rpm
+
 
     sudo yum install git gcc-c++ libusb-devel.x86_64
 
@@ -125,47 +152,3 @@ Compile
     ## you may need a 'make clean' if upgrading to latest code from a previous compile
     make
     sudo make install
-
-
-# Configuration of ircDDBGateway Settings
-
-## Firewall settings
-To properly use the ircDDBGateway for a repeater or inbound traffic you will need to have your system available to the internet please use the following link. If your a user (outbound only connecting) then just make sure outbound traffic is unrestricted or review the following.
-
-* [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
-
-## Call Routing Registration
-In order to use the ircDDB Gateway or StarNET Server fully, the users and repeater need to be registered with, and logged into, a [Call Routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing) network. Audio routing via CCS is available to all gateways and has no restrictions on its use. If you want use of the older DPlus reflectors your users will also need to have registration on the USTrust system, there is no registration for ircDDB repeaters on the older G2 USTrust databases.
-
-## Basic Settings required
-To configure ircDDBGateway you need to run the ircddbgatewayconfig binary on linux or the ?? on windows.
-
-* Gateway on Configuration tool
-* ircDDB Tab on Configuration tool
-* D-PRS Tab on Configuration tool
-* DExtra Tab on Configuration tool
-* Remote Tab on Configuration tool
-* MISC Tab on Configuration tool
-This tab enables and configures some other functions of the system.
-
-The info command enables the use of the '_ _ _ _ _ _ _ I' command being sent for the repeater to return data
-
-The echo command enabled the use of the '_ _ _ _ _ _ _ E' command being sent for the repeater to use the parrotserver
-
-GUI Log enables the ircDDBgateway tool to update its graphical interface, if using remote or headless this would save resources.
-
-D-RATS enables the gateway to encode and transmit D-RATS slow speed data with no other requirements; currently the software will not receive this data unless your on simplex mode only (not working with gateway/internet link)
-
-DTMF Control enables the software to understand commands over the radio path for DTMF
-
-###Repeater 1-4 settings on Configuration tool
-
-## 
-
-
-
-
-
-
-
-
