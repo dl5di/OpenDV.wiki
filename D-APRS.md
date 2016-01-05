@@ -1,4 +1,4 @@
-# DPRS and APRS on irdDDB Gateway
+# DPRS and APRS on ircdDDB Gateway
 
 ## Configuration of connectivity to APRS networks
 
