@@ -16,13 +16,6 @@ The ircDDB Gateway is designed to be used both with the repeaters based on non-I
 
 The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used most places. The instructions assume a fresh install and has packages for source code building.
 
-
-
-
-# **NOTE THIS IS ALL WORK IN PROGRESS AS OF CODE 1/4/16 nothing is working**
-
-
-
 ### raspberryPi-jesse
 
     sudo apt-get update 
@@ -33,9 +26,9 @@ The following is subjective to your system, if your building from source to a rP
 
     sudo apt-get update 
     sudo apt-get upgrade 
-    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig git libwxbase3.0-dev
+    sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig git 
 
-The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion - note this is for 64bit systems you will need to adapt to your platform if needed.
+The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion - note this is for 64bit systems you will need to adapt to your platform if needed. the package libwxbase3.0-dev is the replacement for this.
 
     cd /tmp
     wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
