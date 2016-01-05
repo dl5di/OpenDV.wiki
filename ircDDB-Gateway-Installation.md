@@ -9,7 +9,7 @@ https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
 
 
 ###debian/ubuntu apt
-you may be required to install dependency's such as wx2.8 if so please see further down the page [debian dependency's](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway#debian-jesse-and-ubuntu-1415)
+you may be required to install dependency's such as wx2.8 if so please see further down the page [debian dependency's](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#debian-jesse-and-ubuntu-1415)
 
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
