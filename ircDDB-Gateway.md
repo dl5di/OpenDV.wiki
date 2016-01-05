@@ -16,6 +16,13 @@ The ircDDB Gateway is designed to be used both with the repeaters based on non-I
 
 The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used most places. The instructions assume a fresh install and has packages for source code building.
 
+
+
+
+**NOTE THIS IS ALL WORK IN PROGRESS AS OF CODE 1/4/16 nothing is working**
+
+
+
 ### raspberryPi-jesse
 
     sudo apt-get update 
