@@ -22,17 +22,11 @@ The following is subjective to your system, if your building from source to a rP
     sudo apt-get upgrade 
     sudo apt-get install build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig python-serial wiringPi
 
-### debian-jesse
+### debian-jesse and ubuntu 14/15
 
     sudo apt-get update 
     sudo apt-get upgrade 
     sudo apt-get install git build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig
-
-### debian-ubuntu 14 and 15
-
-    sudo apt-get update 
-    sudo apt-get upgrade 
-    sudo apt-get install git build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev  git
 
 ### centos 7
 
@@ -64,7 +58,7 @@ then simply
 
     sudo apt-get update 
     sudo apt-get upgrade
-    sudo apt-get install ircddbgateway (etc)
+    sudo apt-get install ircddbgateway
 
 ## Development - Build Code from Source
 
