@@ -42,20 +42,14 @@ build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation prov
 
     mkdir /usr/lib/rpm/redhat/ && touch /usr/lib/rpm/redhat/redhat-hardened-ld
 
-## Install pre-compiled Package to rPi or debian
+## Install pre-compiled Package to rPi
 the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
 
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
-    sudo apt-key add dl5di.pk 
-
-The following is for rPi
-    
+    sudo apt-key add dl5di.pk     
     cd ~
     sudo curl http://repo1.ham-digital.net/raspbian/opendv.list -o /etc/apt/sources.list.d/opendv.list
-
-then simply
-
     sudo apt-get update 
     sudo apt-get upgrade
     sudo apt-get install ircddbgateway
