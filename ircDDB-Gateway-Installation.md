@@ -41,6 +41,9 @@ In case of an issue you may easily step back to the version which was installed 
     sudo apt-get downgrade ircddbgateway 
 
 ###fedora dnf
+work in progress KRK
+
+    sudo dnf install ircddbgateway 
 
 ###centos yum
     
@@ -106,6 +109,7 @@ legacy documentation wx2.8 dev
 ### centos 7
 
 work in progress KRK
+
 rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-5.noarch.rpm
 
 
