@@ -108,6 +108,8 @@ Compile
 
 There are binary files for windows available from the 'files' section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
 
+https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
+
 # Configuration of ircDDBGateway Settings
 
 ## Firewall settings
