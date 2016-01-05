@@ -9,15 +9,26 @@ ircDDBGateway can read custom *_Hosts.txt files placed in either the /root direc
 * DExtra X-Reflector
 
 XRFxxx - details http://www.va3uv.com/dextra.htm
-uses the DExtra_Hosts.txt
+
+uses the DExtra_Hosts.txt to update or edit
+
+    sudo nano /usr/local/etc/DPlus_Hosts.txt
+
 * DCS
 
 DCSxxx - details at
-uses the DCS_Hosts.txt
+
+uses the DCS_Hosts.txt to update or edit
+
+    sudo nano /usr/local/etc/DCS_Hosts.txt
+
 * D-Plus
 
 REFxxx - details at
-uses the DPlus_Hosts.txt
+
+uses the DPlus_Hosts.txt to update or edit
+
+    sudo nano /usr/local/etc/DPlus_Hosts.txt
 
 _____
 The ‘klxupdate’ script is provided by gw6wtk and appears on all Western D-Star images since January 2013, this update script also may appear on images built by other providers. You can also install this feature on your own personal build if you wish. Despite it’s title it is not the responsibility of Jonathan Naylor (G4KLX) in any shape or form, any issues with this script are the responsibility Brian gw6wtk.
