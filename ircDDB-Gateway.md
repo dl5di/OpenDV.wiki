@@ -35,6 +35,25 @@ The following is subjective to your system, if your building from source to a rP
     sudo apt-get upgrade 
     sudo apt-get install build-essential portaudio19-dev libusb-1.0-0-dev chkconfig git libwxbase3.0-dev
 
+The following is not ideal but we will be force installing libwxgtk2.8 proceed at your own discretion - note this is for 64bit systems you will need to adapt to your platform if needed.
+
+    cd /tmp
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/wx2.8-headers_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-0_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxbase2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxbase2.8-0_2.8.12.1%2bdfsg2-2_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/wx-common_2.8.12.1-12_amd64.deb
+    wget http://ftp.debian.org/debian/pool/main/libj/libjpeg8/libjpeg8_8d1-2_amd64.deb
+    sudo dpkg -i libjpeg8_8d1-2_amd64.deb
+    sudo dpkg -i wx2.8-headers_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i libwxbase2.8-0_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i libwxbase2.8-dev_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i wx-common_2.8.12.1-12_amd64.deb
+    sudo dpkg -i libwxgtk2.8-0_2.8.12.1+dfsg2-2_amd64.deb
+    sudo dpkg -i libwxgtk2.8-dev_2.8.12.1+dfsg2-2_amd64.deb
+    sudo apt-get -f install
+
 ### debian-ubuntu 14 and 15
 
     sudo apt-get update 
