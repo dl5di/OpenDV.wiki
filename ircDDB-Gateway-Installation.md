@@ -9,8 +9,6 @@ https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
 
 
 ###debian/ubuntu apt
-you may be required to install dependency's such as wx2.8 if so 
-    apt-get install libwxbase2.8-0
 
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
@@ -21,6 +19,10 @@ you may be required to install dependency's such as wx2.8 if so
     #sudo curl http://download.prgm.org/dl5di-soft/opendv/repositories/debian/opendv.list -  o/etc/apt/sources.list.d/opendv.list
     sudo apt-get update 
     sudo apt-get install ircddbgateway
+
+you may be required to install dependency's such as wx2.8 if so
+
+    apt-get install libwxbase2.8-0
 
 Later updates will be installed as usual by the following or apt-get system updates
 
