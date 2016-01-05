@@ -12,9 +12,16 @@ Additionally [dashboards](https://github.com/dl5di/OpenDV/wiki/Gateway-Dashboard
 ## Hardware
 The ircDDB Gateway is designed to be used both with the repeaters based on non-Icom hardware (homebrew repeaters or PC-Repeater software packages as part of this project), and also with Icom repeater hardware (ID-RP2C, IP-RP2000VC etc). This software is not a replacement per-say of the Icom RS-RP2C (G2) software but a open alternative to the software. Indeed it is possible to run a system with the gateway that contains a combination of both Icom and homebrew hardware in almost any permutation.
 
-### Install Dependency
+## Binary for Windows32
 
-The instructions assume a fresh install and has packages for source code building the dev packages.
+There are binary files for windows available from the 'files' section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
+
+https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Release/
+https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
+
+## Linux compile instructions
+
+The instructions assume a fresh install and has packages for source code building the dev packages. Only the rPi has pre-built binary's at this time otherwise you get to build some code!
 
 ### debian-jesse and ubuntu 14/15
 
@@ -76,12 +83,6 @@ Compile
     make
     sudo make install
 
-## Binary for Windows32
-
-There are binary files for windows available from the 'files' section of the [ircDDB Yahoo! group](https://groups.yahoo.com/neo/groups/ircDDBGateway/info) 
-
-https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Release/
-https://groups.yahoo.com/neo/groups/ircDDBGateway/files/Beta/
 
 # Configuration of ircDDBGateway Settings
 
