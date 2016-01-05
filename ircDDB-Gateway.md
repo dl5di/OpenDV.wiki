@@ -19,4 +19,4 @@ see the following dedicated page for [ircddbGateway Installation](https://github
 
 ##Configuration
 
-see the following dedicated page for 
+see the following dedicated page for [ircDDBGateway Configuration](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Configuration)
