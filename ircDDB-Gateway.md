@@ -12,3 +12,11 @@ Additionally [dashboards](https://github.com/dl5di/OpenDV/wiki/Gateway-Dashboard
 ## Hardware
 The ircDDB Gateway is designed to be used both with the repeaters based on non-Icom hardware (homebrew repeaters or PC-Repeater software packages as part of this project), and also with Icom repeater hardware (ID-RP2C, IP-RP2000VC etc). This software is not a replacement per-say of the Icom RS-RP2C (G2) software but a open alternative to the software. Indeed it is possible to run a system with the gateway that contains a combination of both Icom and homebrew hardware in almost any permutation.
 
+##Installation
+this is a large work in progress right now
+
+see the following dedicated page for [ircddbGateway Installation](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation)
+
+##Configuration
+
+see the following dedicated page for 
