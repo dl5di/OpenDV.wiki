@@ -14,13 +14,7 @@ The ircDDB Gateway is designed to be used both with the repeaters based on non-I
 
 ### Install Dependency
 
-The following is subjective to your system, if your building from source to a rPi jesse this will work as listed. wiringPi for example is not a package for debian desktop. Also of note the WX development kit 2.8 is deprecated but still used most places. The instructions assume a fresh install and has packages for source code building.
-
-### raspberryPi-jesse
-
-    sudo apt-get update 
-    sudo apt-get upgrade 
-    sudo apt-get install build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig python-serial wiringPi
+The instructions assume a fresh install and has packages for source code building the dev packages.
 
 ### debian-jesse and ubuntu 14/15
 
@@ -42,8 +36,16 @@ build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation prov
 
     mkdir /usr/lib/rpm/redhat/ && touch /usr/lib/rpm/redhat/redhat-hardened-ld
 
-## Install pre-compiled Package to rPi
-the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary.
+## raspberryPi
+
+### install rPi Pre-reqs
+
+    sudo apt-get update 
+    sudo apt-get upgrade 
+    sudo apt-get install build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig python-serial wiringPi
+
+### Install pre-compiled Package to rPi
+the following is to install a pre-compiled package that is tested typically these match the yahoo! group compiled binary. or use the dev code below.
 
     cd /tmp
     wget http://repo1.ham-digital.net/debian/dl5di.pk 
@@ -53,6 +55,7 @@ the following is to install a pre-compiled package that is tested typically thes
     sudo apt-get update 
     sudo apt-get upgrade
     sudo apt-get install ircddbgateway
+
 
 ## Development - Build Code from Source
 
