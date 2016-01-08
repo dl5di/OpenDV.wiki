@@ -1,5 +1,9 @@
 D-Star repeater mimics an Icom D-Star repeater.
 
+###The D-Star Repeaters
+There is a lot of commonality between the different D-Star repeater implementations, with the main differences between them relating to the way that they interface to the radio. The D-Star Repeater uses a sound card, the DV-RPTR Repeater uses the DV-RPTR modem, the DVAP Node uses the DVAP, the GMSK Repeater uses a GMSK modem, and the Dummy Repeater uses the DV-Dongle but no radio interfacing hardware. The Split Repeater is also an oddity as it used to split the D-Star data between more than one transmitter and receiver, which can be used for a non co-sited transmitter and receiver for example with a 6m or 10m repeater, or to have multiple receivers and then the software will choose the receiver receiving the best signal.
+
+
 # Configuration
 The configuration of the D-Star Repeater is done either via the D-Star Repeater Configuration program, or via a text based script. 
 
