@@ -1,7 +1,7 @@
 D-Star repeater mimics an Icom D-Star repeater.
 
 ###The D-Star Repeaters
-There is a lot of commonality between the different D-Star repeater implementations, with the main differences between them relating to the way that they interface to the radio. The D-Star Repeater uses a sound card, the DV-RPTR Repeater uses the DV-RPTR modem, the DVAP Node uses the DVAP, the GMSK Repeater uses a GMSK modem, and the Dummy Repeater uses the DV-Dongle but no radio interfacing hardware. The Split Repeater is also an oddity as it used to split the D-Star data between more than one transmitter and receiver, which can be used for a non co-sited transmitter and receiver for example with a 6m or 10m repeater, or to have multiple receivers and then the software will choose the receiver receiving the best signal.
+There is a lot of commonality between the different D-Star repeater implementations, with the main differences between them relating to the way that they interface to the radio. The D-Star Repeater uses a sound card, the DV-RPTR Repeater uses the DV-RPTR modem, the DVAP Node uses the **DVAP**, the GMSK Repeater uses a **GMSK modem**, and the **Dummy Repeater** uses the DV-Dongle but no radio interfacing hardware. The Split Repeater is also an oddity as it used to split the D-Star data between more than one transmitter and receiver, which can be used for a non co-sited transmitter and receiver for example with a 6m or 10m repeater, or to have multiple receivers and then the software will choose the receiver receiving the best signal.
 
 #Hardware
 If you are using the sound card based repeaters you will need, as well as a PC, you'll also need a Velleman K8055 USB control board, or a URI USB combined audio card and ports, or a serial port, which handles all of the interfacing to the outside world, apart from the audio (except the URI USB). A serial port, real or virtual may also be used by the software to interface the analogue repeater to external programs or hardware. For the GMSK Repeater you will need a Satoshi compatible GMSK modem, for the DVAP Node you will need a DVAP, and for the DV-RPTR Repeater you will need a DV-RPTR modem.
@@ -13,7 +13,7 @@ The meanings of the pins are identical to those used on the analogue repeater ap
 
 
 #Configuration
-The configuration of the D-Star Repeater is done either via the D-Star Repeater Configuration program, or via a text based script. 
+The configuration of the D-Star Repeater is done either via the D-Star Repeater Configuration program, or via a text based script. An area of commonality is the configuration, and the common configuration tabs are presented below.
 
 The command lines to invoke the configuration program are:
 
@@ -116,6 +116,13 @@ The modem does automatic receive inversion detection leaving only the transmit i
 This allows for the type of driver, and the address, of the GMSK modem to be set. On Windows the default driver type is WinUSB, with the other option being for the LibUSB driver. On Linux the only driver is LibUSB and no option for choosing the driver is available. The default address is 0x300 which is also the default for the GMSK modem, however in order to have more than one GMSK modem attached to a PC, they need to have unique addresses. The value given here must match the value set in the firmware.
 
 GMSK Modems can be very temperamental to use depending on the PC hardware that is connected to them. With the increased range of modems now available, I do not recommend that any new system be created that uses a GMSK modem.
+
+##The Controller setting (GMSK and DV-RPTR)
+With the GMSK and DV-RPTR Repeaters, an optional controller may be specified so that the repeater may be interfaced to an analogue repeater controller, or to allow for the use of the controller to control local hardware.
+
+The Type may only be a Velleman K8055, with the choice of up to one of four hardware addresses which are set on the Velleman PCB. The Time entry sets the hang time to be used on the active line. 
+
+This will remain high for the pre-defined period after the repeater has stopped processing an incoming D-Star transmission, this includes timeouts and inputs with an invalid RPT1 setting.
 
 ### Sound Card
 This contains the audio ports, mode and GMSK inversion. The audio ports are the ones where the audio from the discriminator and the drive to the modulator is set. Testing has shown that the best results are obtained when using the cheapest external USB sound card that you can find! Probably due to the lack of filtering on them.
