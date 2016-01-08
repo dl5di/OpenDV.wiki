@@ -12,3 +12,5 @@ If you have fulfilled these requirements then send your bug report to the approp
      by default logs will be set in /var/log
      logs will be named something like ircDDBGateway-YYYY-MM-DD.log
      if you are running stuff as just 'sudo blah' it could also be in the /root (home)
+
+Additionally you may use the submission page here - https://github.com/dl5di/OpenDV/issues
