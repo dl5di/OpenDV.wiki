@@ -1,3 +1,8 @@
+What is Dummy Repeater
+
+
+
+
 In use, the entries in the UR, RPT1, and RPT2 controls are set to the same values as you would expect to program into a radio, the example above gives an idea of what is expected. The values set in the UR, RPT1, and RPT2 controls are stored by the program and are restored when the program is started again.
 Incoming transmissions appear in the Current area, and also in the list at the bottom of the screen. If any text is received from the user then that will appear also. The Repeater section shows data sent out from the gateway to the repeater which would appear over the air under various circumstances.
 To transmit, set the callsigns correctly, and press the Transmit button. This is a toggle button and so does not need to be pressed continuously whilst on air. It should be clicked again to go back to receive. When on transmit, a message saying “Transmit” appears with a red background on the GUI to remind you of your status, if hat message goes off while the transmit button has been pressed then that probably means that you have timed out (see later).
