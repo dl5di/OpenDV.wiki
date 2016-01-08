@@ -6,9 +6,19 @@ There is a lot of commonality between the different D-Star repeater implementati
 #Hardware
 If you are using the sound card based repeaters you will need, as well as a PC, you'll also need a Velleman K8055 USB control board, or a URI USB combined audio card and ports, or a serial port, which handles all of the interfacing to the outside world, apart from the audio (except the URI USB). A serial port, real or virtual may also be used by the software to interface the analogue repeater to external programs or hardware. For the GMSK Repeater you will need a Satoshi compatible GMSK modem, for the DVAP Node you will need a DVAP, and for the DV-RPTR Repeater you will need a DV-RPTR modem.
 
-For the audio D-Star Repeater the following are used:
---table needed---
+For the audio D-Star Repeater the following are used: (this table sucks fix it)
 
+```
+Function, Velleman, URI USB, Serial Port(Config 1), Serial Port (Config 2), Serial Port (Config 3)
+
+Transmit , Output 1,    	1,  	DTR,  	RTS,  	RTS
+Heartbeat	Output 3	2	RTS	DTR	DTR
+Active	Output 4	3		
+Output 1	Output 5	4			
+Output 2	Output 6			
+Output 3	Output 7			
+Output 4	Output 8
+```	
 The meanings of the pins are identical to those used on the analogue repeater apart from only having one transmit output and no external battery input. See the definitions above for more information about the pins that are used. The GMSK Repeater and DV-RPTR Repeater also have the option to use a Velleman K8055 as an external controller in order to interface to an analogue repeater controller to form a dual-mode repeater, and to offer control options for hardware.
 
 
