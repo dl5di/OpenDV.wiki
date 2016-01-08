@@ -1,4 +1,4 @@
-
+D-Star repeater mimics an Icom D-Star repeater.
 
 # Configuration
 The configuration of the D-Star Repeater is done either via the D-Star Repeater Configuration program, or via a text based script. 
