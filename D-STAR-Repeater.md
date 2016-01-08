@@ -20,6 +20,8 @@ For a simple basic configuration of one gateway and one repeater, only the Calls
 
 The “config name” is an optional name that is used to identify the particular instance of the repeater being configured, the name may be almost anything, however it is recommended to use a single number or letter. If only one repeater is needed then the “config name” can be omitted. This would be used to run multiple repeater systems on one PC system.
 
+Once the configuration has been finalized, it may be saved by choosing the Save option from the File menu. Closing the program without saving the configuration will cause your changes to be lost. In all cases the D-Star Repeater will need to (re)started for the changes to take effect. If your on Linux saving may fail if the application cant no write a config you may need to run the application with super user permissions
+
 ## Callsign Tab
 
 The **CallSign Setting** you enter your chosen radio Callsign without the usual D-Star suffix. The suffix is one of A, B, or C with C for 2m, B for 70cms, and A for 23cms. Other bands like 6m, 4m, 220MHz, or 928MHz are more problematic. The program will append the two parts with the correct number of spaces. The Gateway callsign is also set here, typically it will be the same as the main callsign, but need not be, the G at the end of the callsign is appended automatically.
@@ -75,11 +77,111 @@ Setting the Voice entry to On enables the beacon audio, and it is important that
 ## The Modem Tab
 The need to support so many different types of hardware means that the modem tab is only used for choosing the particular hardware type in use. The real work is done after the Configure… button is pressed, and the hardware specific dialogue box appears. The hardware types supported are: DVAP, DVMEGA, DV-RPTR V1, DV-RPTR V2, DV-RPTR V3, GMSK Modem, Sound Card, and Split. The Split is not a hardware type, but is treated as such by the repeater.
 
-## DVAP Tab specific settings
+### DVAP settings
 This allows for the settings on the DVAP to be set. The first entry is the Port which is the virtual serial port used by the DVAP. DVAPs come in either 2m or 70cms flavours and in order to ensure that no mistakes are made when entering the frequency, the type of DVAP needs to be selected, dependent on this setting, the range of frequencies that may be entered changes. The next entry is the Frequency, which is the transmit and receiver frequency in Hertz.
 Next is the transmit power in dBm which ranges from -12 dBm (0.06 mW) to +10 dBm (10 mW), the default is the full +10 dBm. Finally is the squelch level which may be in the range from -128 dBm to -45 dBm, with the default being -100 dBm.
 
-KRK EDIT PAGE 10
+### DVMEGA settings
+This allows for the settings on the DVMEGA to be set. The first entry is the Port which is the virtual serial port used by the DVMEGA. Under Windows you need to ensure that the driver is loaded, which usually comes with the Arduino development software, the Arduino is not supported by default under Windows.
+Next you choose the type of DVMEGA. There is the choice of a basic node (modem) or a complete dual-band radio. This choice affects the options that are available to enter. The top screenshot shows the options when in Radio mode and the bottom in Node.
+
+In Node mode the choice of inversion on transmit and receive may be made. In Radio mode the band is selected, 2m or 70cms, which is used to validate the frequency that must be entered, the frequency is entered in Hertz.
+The TX Delay is common to both types of DVMEGA and is used to allow for any key-up delay of the associated transmitter.
+
+### DV-RPTR V1
+This allows for the port of the DV-RPTR modem to be set. On Linux the port is similar to /dev/ttyACM0 and on Windows it appears as a standard serial port. The other settings are common to all platforms. They are whether to invert the signal in the transmit or receive paths, which port to use on the modem, the default is the A port. The next two are sliders and control the audio level, between 0 and 100%, and the transmit delay before the audio is sent, which can be set in milliseconds.
+
+### DV-RPTR V2 & V3
+Although the D-Star Repeater treats these two modems as separate types, in reality they are the same firmware with the same facilities.
+
+Uniquely these modems may be attached to a PC either via USB or via an IP network. The top screenshot shows the setup screen when using USB and the bottom when using the network.
+In USB mode, the virtual serial port that the modem is using needs to be selected, and the Address and Port entries are disabled, conversely when Network mode is selected the USB Port entry is disabled and the IP address and port of the modem may be entered.
+
+The modem does automatic receive inversion detection leaving only the transmit inversion to be set. The output level may be specified along with a TX Delay to allow for the speed of the transmitter keying up.
+
+### GMSK Modem
+This allows for the type of driver, and the address, of the GMSK modem to be set. On Windows the default driver type is WinUSB, with the other option being for the LibUSB driver. On Linux the only driver is LibUSB and no option for choosing the driver is available. The default address is 0x300 which is also the default for the GMSK modem, however in order to have more than one GMSK modem attached to a PC, they need to have unique addresses. The value given here must match the value set in the firmware.
+
+GMSK Modems can be very temperamental to use depending on the PC hardware that is connected to them. With the increased range of modems now available, I do not recommend that any new system be created that uses a GMSK modem.
+
+### Sound Card
+This contains the audio ports, mode and GMSK inversion. The audio ports are the ones where the audio from the discriminator and the drive to the modulator is set. Testing has shown that the best results are obtained when using the cheapest external USB sound card that you can find! Probably due to the lack of filtering on them.
+The RX and TX Levels are used for equalising the levels between the Analogue and D-Star repeaters when they share the same transmitter and receiver, if you are not running in such a configuration then just set leave them at 100% and forget about it.
+
+The GMSK inversion is set when the signal from the discriminator is inverted compared to what the software expects, and a separate inversion is settable for transmission when the same is true for the modulator. The GMSK inversion is set when the signal from the discriminator is inverted compared to what the software expects, and a separate inversion is settable for transmission when the same is true for the modulator.
+The TX Delay sets the amount of time between setting the transmit line and the transmitter sending audio, the TX Tail does the converse and pads the audio out until the transmitter drop at the end of a transmission.
+
+### Split
+The full details on how to set up a Split repeater system are beyond the scope of this document, see Setting Up the Split Mode document. This is what that document says about this screen.
+
+Each transmitter(s) are receiver(s) have unique name(s) (set on the Network tab) and they appear in this dialogue. The transmit/receive sites appear in both the TX and RX Names section, while the receive sites appear only in the RX Name section, and the transmit sites in the TX Name section. TRX2 is missing in the TX Name section due to a lack of space.
+If all of the transmitters, receivers, or transmitter/receivers are operating on the same computer then the Local Addr can be set to 127.0.0.1, otherwise it should be left blank. The Local Port should be set to a value that is not already used, 20012 would have been fine in this example (20010 and 20011 are already in use), but 20013 was chosen. This value can be almost anything as long as it doesn’t clash with another use on your computer.
+
+The Packet timeout is used to allow the Split portion to wait long enough to receive all of the data from the different receivers before choosing the best one. This value must be determined by trial and error, and statistics logged by the Split portion of the repeater will be useful in determining the best value. Too short and data will be ignored, too long and unnecessary delays will be introduced into the system.
+
+## The Control Tabs 1 and 2
+These are to allow remote control of the D-Star Repeater using values of Your, RPT1 and RPT2 callsigns. The use of these commands is enabled or disabled at the top, and if enabled then values should be entered into the four fields. They do not need to be valid callsigns, and they will not be relayed through the repeater. The correct combination of RPT1, RPT2 and the Shutdown value in Your callsign will shutdown the repeater, while the correct combination of RPT1, RPT2 and the Startup value will restart it if it is shutdown.
+
+The control entries for Status 1, Status 2, Status 3, Status 4, and Status 5 are used for triggering the status messages from the repeater. These messages are passed to the repeater from the ircDDB Gateway and are displayed on the screen, and the correct combination of Your, Rpt1, and Rpt2 will trigger a reply from the repeater with the status message in the slow data portion of the transmission.
+
+The Output 1 to Output 4 commands flip the state of four output lines, if they are available.
+
+Up to two external commands may be setup to run based on combinations of Your, RPT1, RPT2 callsigns. On the screen there are two entries each for Command 1 and Command 2, the first entry is the Your callsign used to invoke them, the second entry is the command itself. This text is sent to the shell and is outside the control of the repeater software, so be careful!
+
+Note that configuration changes do not take effect until the software is re-started.
+All commands are logged along with the My callsign, even for failed commands that have the correct RPT1 and RPT2 but not the correct values of Your callsign. It should be noted that the value used for RPT1 used here must be different from the callsign used for the repeater otherwise it will not correctly relay users.
+
+## The Controller Tab
+An optional controller may be specified so that the repeater may be interfaced to an analogue repeater controller, or to allow for the use of the controller to control local hardware.
+
+The Type may be a Velleman K8055, an Arduino, or a serial port. The Velleman has the choice of one of four hardware addresses which are set on the Velleman PCB. The Arduino is addressed by specifying the serial port that it is attached to, real or USB. The serial port is simply that, and allows only limited control. The Config option allows for different uses of the output pins and is only used with the serial port because it is so limited.
+
+The Time entry sets the hang time to be used on the active line. This will remain high for the pre-defined period after the repeater has stopped processing an incoming D-Star transmission, this includes timeouts and inputs with an invalid RPT1 setting.
+
+
+#Running the D-Star Repeater
+Under Windows the D-Star Repeater this program appears in the start menu, and if only running one instance, and the D-Star Repeater Config has also been run that way, then it should work. However if more flexibility is needed then the repeater needs to be run from the command line. This is usual under Linux, where two versions of the repeater software exist.
+
+The commands for running the D-Star Repeater are:
+
+    DStarRepeater.exe [-nolog] [-gui] [-logdir directory] [-confdir directory] [-audiodir directory] [config name]
+
+    dstarrepeater [-nolog] [-gui] [-logdir directory] [-confdir directory] [-audiodir directory] [config name]
+    dstarrepeaterd [-daemon] [-nolog] [-logdir directory] [-confdir directory] [-audiodir directory] [config name]
+
+On Windows the D-Star Repeater program is named DStarRepeater.exe and is a GUI based program, as is the Linux version which is named dstarrepeater also GUI. Also on Linux is a program named dstarrepeaterd which is a daemon version of the repeater. The -daemon command line switch is used on the command line version to put the program into the background, and to disassociate it from the controlling terminal. The program will return immediately, but using the ps command will show that it is running in the background.
+
+All versions have an optional parameter which signifies the configuration to be used, and this must be set on the command line when running as well as configuring the repeater via the config program. **This name will appear on the title bar as well as affecting the name of the log file used.** 
+
+The location of the configuration file, which is used when running under Linux is normally found in the /etc directory, but this depends on the Linux distribution that it is built for. The -confdir option allows the location of the directory containing the configuration file to be set explicitly, it is also a valid option under Windows but performs no function. The log directory can likewise be changed from the default location.
+
+The –gui flags switches on GUI updates in the GUI version of the program as by default GUI updates are switched off. The hardware type of the repeater appears in the title bar of the repeater in GUI mode.
+
+The –audiodir option is used to set the location where the repeater will write .dvtool file if audio logging is enabled.
+The repeater will log events to a log file that has the name of the config name as well as the date that the log data refers to in its name. An example being DStarRepeater_1-20140310.log for a repeater with a config name of “1” and DStarRepeater-20140310.log for another than has no config name.
+
+In daemon mode, a SIGUSR1 signal to the program will cause it to exit cleanly, this is preferred to sending a SIGKILL or other signal to it.
+
+The GUI changes depending on whether it is running with a DVAP or other hardware. In DVAP mode the GUI is broadly similar, the only difference being that there is a section that displays the status of the receiver within the DVAP. In it you can see the squelch status as well as the measured level of the input signal.
+
+The main screen simply shows the status of the repeater, and there are no controls to operate. You'll see a summary of any received stations, and a simple status panel to show what the repeater is doing.
+
+Normally the GUI is disabled but it may be switched on in the Release build by specifying the -gui option on the command line, or by clicking on the View menu and enabling the GUI Updates.
+
+The Status section shows the internal status of the repeater. The RX State shows the status of the receiver state machine, while the Rpt State shows the overall repeater state and it has a number of values including Listening, Waiting, Timeout, Valid and Invalid. An incoming D-Star transmission may not have the correct value in RPT1 or some other setting, and such a transmission would be received correctly but counted as Invalid and not relayed.
+
+The TX value mirrors the transmit output pin on the DV-RPTR modem.
+
+The Headers section shows information about the currently received D-Star transmission, the callsigns in the header, and the header flags (in hex). This header is shown only if the header isn't corrupt but is shown even if it isn't valid from the point of view of the repeater.
+
+The Timers section shows the state of the internal timers, all of their meanings have been discussed above, except for the watchdog. The values are displayed as n1/n2 where n1 is the current counting value and n2 is the trigger value, the values of n1 may go over n2 in operation. A value of zero for n1 indicates that the time is not active as will be seen.
+The Gateway section displays the information sent from the gateway to the repeater which may be requested by the user, using the status command that may be set in the configuration program.
+
+There is a menu entry named Actions which allows local use of the remote commands for the software. These are Shutdown, Startup, Command 1, Command 2, Command 3, and Command 4. The menu entry named Outputs allows hardware outputs 1, 2, 3, and 4 to be controlled from the GUI.
+
+It is possible to write .dvtool files of all the local RF D-Star traffic by enabling the Logging option on the File menu. This creates a .dvtool file for each incoming RF transmission, and can quickly fill up a disk unless care is taken to remove old .dvtool files.
+
+Exiting the program is done by selecting Exit from the File menu.
 
 
 http://dsyncg2.dstarusers.org/info/
