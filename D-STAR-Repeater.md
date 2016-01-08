@@ -79,6 +79,7 @@ The recorded audio is in a file in your home directory named "Announce GB7XYZ B.
 
  If no file named "Announce_GB7XYZ_B.dvtool" is found then it will look for a file named "Announce.dvtool" in your home directory, so that a global announcement can be sent from all repeaters, but can be overridden by a locally produced dvtool file. At the end of your transmission to the repeater to record or delete your file, the repeater will helpfully reset your RPT1 and RPT2 values for you.
 
+
 ## The Beacon Tab
 The beacon timer is used by the repeater to control the transmission of a repeater identification transmission when the repeater is not in use. The beacon may be silent with slow data text associated with it, or it may include audio which spells the callsign of the repeater as well as the slow data text.
 
