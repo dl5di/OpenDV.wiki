@@ -38,6 +38,8 @@ There is a lot of commonality between the different D-Star repeater implementati
 In order to reduce the length of the document, the areas of commonality between these repeaters is presented here, and the repeater specific parts of the different D-Star repeaters is presented in the repeater specific sections below.
 An area of commonality is the configuration, and the common configuration tabs are presented below.
 
+# Configuration
+
 ##The Callsign Tab
 Here you enter your chosen radio **Callsign** without the usual D-Star suffix. The suffix is one of A, B, or C with C for 2m, B for 70cms, and A for 23cms. Other bands like 6m, 4m, 220MHz, or 928MHz are more problematic. The program will append the two parts with the correct number of spaces. The Gateway callsign is also set here, typically it will be the same as the main callsign, but need not be, the G at the end of the callsign is appended automatically.
 
@@ -55,6 +57,58 @@ The **Ack** setting is to make the repeater software send a short transmission a
 **RPT1 Validation** which is by default on, is used control access to the repeater based on RPT1. If it is on then only stations in duplex mode with the correct callsign set in the RPT1 position, this is standard behaviour for D-Star repeaters. If it is set to off then a D-Star radio in simplex mode can also access the repeater and the correct values will be inserted into RPT1 and RPT2 within the repeater software.
 
 ##The Network Tab
+The Network tab is for entry of the **IP address**, not hostname, of the Gateway to the D-Star Reflector. This should be in standard dotted IP notation. Leaving the IP address as blank stops the Repeater from communicating with a Gateway. The port of the Gateway is set here and should be between 1 and 65535 with the default being 20010.
 
+An entry for the **Local Address** is also available so that the repeater can be bound to a specific interface, real or virtual. Like the gateway address, this is in dotted IP address notation and not a hostname. Setting this entry to blank allows the repeater to bind to all network ports, the default. The local port can also be set, with the value being between 1 and 65535 and the default being 20011. It is not recommended that port numbers of 20001, 30001, 30051, or 40000 are used for either the Gateway or Local Port.
 
-# Configuration
+The values in this tab should match the values on the Gateway and Repeater tabs within the ircDDBGateway and on the Repeater tab of the DExtra or DCS Gateway and the Network Tab of the Parrot Controller.
+
+##The Timers Tab
+This controls the repeater timers, the **timeout**, and the period of time between a transmission ending and the ack being transmitted. The defaults for these are 180s and 500ms respectively, setting the timeout to zero removes the timeout. Changes to the configuration only take effect once the software has been restarted. Note that the timeout only affects radio users and not ones coming in from the network, it is expected that the remote systems will provide the required timeout.
+
+The **ack timer** has a different use when in Gateway mode (see above), in that mode it is the time after the last transmission coming in via the network before the next transmission coming in via the network will be handled. This is to ensure that the repeater has time to send its ack, before the next one is transmitted.
+
+The Timers Tab for the D-Star Repeater has one more entry than the Timers Tab in the other software and is covered in its own section below.
+
+##The Beacon Tab
+The beacon timer is used by the repeater to control the transmission of a repeater identification transmission when the repeater is not in use. The beacon may be silent with slow data **message** associated with it, or it may include audio which spells the callsign of the repeater as well as the slow data text.
+
+The default beacon time is ten minutes, and setting it to zero suppresses the beacon. The text transmitted is set here, and by default is the name of the repeater software along with the version date, it is recommended that this text be replaced with something more meaningful, up to a maximum of twenty characters.
+
+Setting the **Voice ** entry to On enables the beacon audio, and it is important that the **language** is also set correctly in this case so that the sound of the beacon is correct.
+
+##The Control 1 and Control 2 Tabs
+These are to allow remote control of the D-Star repeater using values of Your, RPT1 and RPT2 callsigns. The use of these commands is enabled or disabled at the top, and if enabled then values should be entered into the four fields. They do not need to be valid callsigns, and they will not be relayed through the repeater. The correct combination of RPT1, RPT2 and the Shutdown value in Your callsign will shutdown the repeater, while the correct combination of RPT1, RPT2 and the Startup value will restart it if it is shutdown.
+
+The control entries for Status 1, Status 2, Status 3, Status 4, and Status 5 are used for triggering the status messages from the repeater. These messages are passed to the repeater from the ircDDB Gateway and are displayed on the screen, and the correct combination of Your, Rpt1, and Rpt2 will trigger a reply from the repeater with the status message in the slow data portion of the transmission.
+
+The Output 1 to Output 4 commands flip the state of four output lines, if they are available.
+Up to two external commands may be setup to run based on combinations of Your, RPT1, RPT2 callsigns. On the screen there are two entries each for Command 1 and Command 2, the first entry is the Your callsign used to invoke them, the second entry is the command itself. This text is sent to the shell and is outside the control of the repeater software, so be careful!
+
+Note that configuration changes do not take effect until the software is re-started.
+All commands are logged along with the My callsign, even for failed commands that have the correct RPT1 and RPT2 but not the correct values of Your callsign. It should be noted that the value used for RPT1 used here must be different from the callsign used for the repeater otherwise it will not correctly relay users.
+
+##The Controller Tab
+With the GMSK and DV-RPTR Repeaters, an optional controller may be specified so that the repeater may be interfaced to an analogue repeater controller, or to allow for the use of the controller to control local hardware.
+
+The Type may only be a Velleman K8055, with the choice of up to one of four hardware addresses which are set on the Velleman PCB. The Time entry sets the hang time to be used on the active line. 
+
+This will remain high for the pre-defined period after the repeater has stopped processing an incoming D-Star transmission, this includes timeouts and inputs with an invalid RPT1 setting.
+
+---finish document
+
+#Running the Repeater
+
+The main screen simply shows the status of the repeater, and there are no controls to operate. You'll see a summary of any received stations, and a simple status panel to show what the repeater is doing.
+
+Normally the GUI is disabled but it may be switched on in the Release build by specifying the -gui option on the command line, or by clicking on the View menu and enabling the GUI Updates.
+
+The Status section shows the internal status of the repeater. The RX State shows the status of the receiver state machine, while the Rpt State shows the overall repeater state and it has a number of values including Listening, Waiting, Timeout, Valid and Invalid. An incoming D-Star transmission may not have the correct value in RPT1 or some other setting, and such a transmission would be received correctly but counted as Invalid and not relayed.
+The TX value mirrors the transmit output pin on the modem.
+
+The Headers section shows information about the currently received D-Star transmission, the callsigns in the header, and the header flags (in hex). This header is shown only if the header isn't corrupt but is shown even if it isn't valid from the point of view of the repeater.
+
+The Timers section shows the state of the internal timers, all of their meanings have been discussed above, except for the watchdog. The values are displayed as n1/n2 where n1 is the current counting value and n2 is the trigger value, the values of n1 may go over n2 in operation. A value of zero for n1 indicates that the time is not active as will be seen.
+
+It is possible to write .dvtool files of all the local RF D-Star traffic by enabling the Logging option on the File menu. This creates a .dvtool file for each incoming RF transmission, and can quickly fill up a disk unless care is taken to remove old .dvtool files.
+
