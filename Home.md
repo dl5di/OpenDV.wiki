@@ -11,9 +11,14 @@ please see the Yahoo! users group email reflectors. for peer-support. this page 
 This software is a compilation of three major projects the ircDDB Gateway and the PC-Repeater Controller software's.
 * [ircDDB Gateway](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway)
 G4KLX ircDDB Gateway package. This program when used with either an Icom ID-RP2C based repeater stack or one or more homebrew repeaters (pc repeater controller)
-* (pc repeater controller) better named the [AnalogueRepeater](https://github.com/dl5di/OpenDV/wiki/Analogue-Repeater), [DStarRepeater](https://github.com/dl5di/OpenDV/wiki/D-STAR-Repeater) (including the GMSK modem, DV-RPTR modem, and DVAP), [DummyRepeater](https://github.com/dl5di/OpenDV/wiki/Dummy-Repeater) 
+* PC-based repeater controllers (pc repeater controller) that are able to provide analogue, D-Star or combined repeater controlling
 
-PC-based repeater controllers that are able to provide analogue, D-Star or combined repeater controlling
+    1. [AnalogueRepeater](https://github.com/dl5di/OpenDV/wiki/Analogue-Repeater) 
+
+    1. [DStarRepeater](https://github.com/dl5di/OpenDV/wiki/D-STAR-Repeater) (including the GMSK modem, DV-RPTR modem, and DVAP), 
+
+    1. [DummyRepeater](https://github.com/dl5di/OpenDV/wiki/Dummy-Repeater) 
+
 * [MMDVM project](https://github.com/dl5di/OpenDV/wiki/MMDVM-Host), Multi-Mode Digital Voice Modem is a combined hardware and software development of a modem to handle all amateur digital voice modes and repeater controlling.
 
 The software package comes as a pre-compiled binary (via Yahoo! group or deb/rpm repositories) or via the source code on this project page. The code will run on on intel CPU as well as ARM found in raspberry systems. Additionally the project code can be compiled for Microsoft Windows or Linux systems.
