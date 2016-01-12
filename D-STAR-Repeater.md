@@ -21,6 +21,12 @@ Output 4	Output 8
 ```	
 The meanings of the pins are identical to those used on the analogue repeater apart from only having one transmit output and no external battery input. See the definitions above for more information about the pins that are used. The GMSK Repeater and DV-RPTR Repeater also have the option to use a Velleman K8055 as an external controller in order to interface to an analogue repeater controller to form a dual-mode repeater, and to offer control options for hardware. When using the URI Serial/Radio interface You use the "Sound Card" modem.  Then serial, gpio, ... for PTT
 
+The two status outputs are Heartbeat and Active, Heartbeat toggles every one second when the software is running correctly and is an indication of the health of the software. A lack of toggling of this line indicates that the software has hung and is in need of restarting.
+
+Active goes high when the repeater transmits and for a period afterwards, this period being set within the configuration programs. RF Transmit is to key the repeater transmitter.
+
+The four remaining outputs, if supported, can be used to control external hardware, and are accessed from the GUI menu.
+
 
 #Configuration
 The configuration of the D-Star Repeater is done either via the D-Star Repeater Configuration program, or via a text based script. An area of commonality is the configuration, and the common configuration tabs are presented below.
