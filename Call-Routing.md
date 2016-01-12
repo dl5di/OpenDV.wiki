@@ -114,5 +114,7 @@ Advantages:
 * Existing database, many existing IDs for DSTAR-users who also use DMR
 * A big step to one common digital voice infrastructure
 
+More Info http://ham-digital.net/html/ccs7-ENG.html
+
 ### Configuration on ircDDB Gateway
 
