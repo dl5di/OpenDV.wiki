@@ -32,6 +32,8 @@ uses the DExtra_Hosts.txt to update or edit
 ## DCS
 DCS systems are reflectors that lean on modes other then just DSTAR, for example HAM-DMR, System Fusion, P25 systems and the CCS7 call routing are more predominate here. DTMF codes are used for group and linking in addition to DSTAR style commands, this enables non DSTAR radios to use the gateway concept. You will need a CCS7 ID to use these repeaters effectively.
 
+The new CCS7-IDs will be required in future to get access to the DCS reflector network
+
 **DCSxxx** - details at http://xreflector.net/neu3/
 
 uses the DCS_Hosts.txt to update or edit
