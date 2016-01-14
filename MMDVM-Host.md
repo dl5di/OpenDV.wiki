@@ -15,26 +15,5 @@ providing an inverted output if needed. The extra output can be used to drive a 
 [a dedicated Yahoo! group for MMDVM](https://groups.yahoo.com/neo/groups/mmdvm/info)
 
 
-## Build Code from Source
-
-To pull for the first time
-
-    cd ~
-    git clone https://github.com/dl5di/OpenDV.git
-
-To update to latest code
-
-    cd ~
-    git pull
-
-Compile
-
-    cd ~/OpenDV/MMDVMHost
-    make
-
-## Usage
-
-Usage: MMDVMHost \<conf file\>
-
-    ./MMDVMHost
-
+the project was moved to a new location 
+https://github.com/g4klx
