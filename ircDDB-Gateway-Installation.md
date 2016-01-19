@@ -141,6 +141,11 @@ To update to latest code
     cd ~/OpenDV
     git pull
 
+Change Options if needed
+
+    for raspberry pi GPIO for example
+    edit 'settings.mk' and ad '-DGPIO' and '-lwiringPi'
+
 Compile
 
     cd ~/OpenDV/ircDDBGateway
