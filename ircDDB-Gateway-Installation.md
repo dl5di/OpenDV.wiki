@@ -143,8 +143,10 @@ To update to latest code
 
 Change Options if needed
 
-    for raspberry pi GPIO for example
-    edit 'settings.mk' and ad '-DGPIO' and '-lwiringPi'
+    cp settings_raspbian_armhf_pi2.mk settings.mk
+or
+
+    cp settings_raspbian_armhf_pi.mk settings.mk
 
 Compile
 
