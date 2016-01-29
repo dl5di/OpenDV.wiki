@@ -40,6 +40,11 @@ uses the DCS_Hosts.txt to update or edit
 
     sudo nano /usr/local/etc/DCS_Hosts.txt
 
+## XRF
+XRF systems are the newest of the bunch, they provide a "all mode" (DSTAR SYSTEM-FUSION DMR) connectivity. they are compatible with linking technologies of all systems.
+
+***XRFxxx** - details at https://groups.yahoo.com/neo/groups/xlxd-star/info
+
 _____
 The ‘klxupdate’ script is provided by gw6wtk and appears on all Western D-Star images since January 2013, this update script also may appear on images built by other providers. You can also install this feature on your own personal build if you wish. Despite it’s title it is not the responsibility of Jonathan Naylor (G4KLX) in any shape or form, any issues with this script are the responsibility Brian gw6wtk.
 
