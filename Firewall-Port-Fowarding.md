@@ -11,6 +11,7 @@ Most people will only need to port forward a small subset, typically:
     DCS	                  UDP, 30051-30059	    -DCS gateway and reflector linking, also used by DCS_LINK if enabled.
     D-Plus	              UDP/TCP, 20001-20009	-D-Plus gateway and reflector linking (both UDP and TCP)
     CCS	                  UDP, 30061-30065	    -CCS callsign or repeater routing
+    DV Dongle             UDP, 50001            -DExtra Connections
     Remote Control	      UDP, [you choose]     -For the remote control protocol
     Dashboard HTTP        TCP, 80 or 443        -For HTTP access to the dashboard
 
