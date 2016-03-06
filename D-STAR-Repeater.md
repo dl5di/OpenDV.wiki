@@ -9,15 +9,16 @@ If you are using the sound card based repeaters you will need, as well as a PC, 
 For the audio D-Star Repeater the following are used:
 
 ```
-Function    Velleman     URI USB    (Config 1), (Config 2), (Config 3)
+Function    Velleman     URI USB    PI-GPIO    (Config 1), (Config 2), (Config 3)
 
-Transmit    Output 1     	1  	      DTR     RTS     RTS
-Heartbeat	Output 3        2	      RTS     DTR     DTR
-Active	    Output 4	    3		
-Output 1	Output 5        4			
-Output 2	Output 6			
-Output 3	Output 7			
-Output 4	Output 8
+Transmit    Output 1     	1  	    12              DTR     RTS     RTS
+            Output 2                13
+Heartbeat	Output 3        2	    14              RTS     DTR     DTR
+Active	    Output 4	    3		11
+Output 1	Output 5        4	    10		
+Output 2	Output 6		        6	
+Output 3	Output 7		        5	
+Output 4	Output 8                4
 ```	
 The meanings of the pins are identical to those used on the analogue repeater apart from only having one transmit output and no external battery input. See the definitions above for more information about the pins that are used. The GMSK Repeater and DV-RPTR Repeater also have the option to use a Velleman K8055 as an external controller in order to interface to an analogue repeater controller to form a dual-mode repeater, and to offer control options for hardware. When using the URI Serial/Radio interface You use the "Sound Card" modem.  Then serial, gpio, ... for PTT
 
@@ -31,9 +32,6 @@ If you are using a Raspberry Pi the GPIO pins can be used, please note that you 
 
 Inputs on GPIO
 GPIO Pins 8,9,7,0,2 are used corresponding to Input 1,2,3,4,5 respectively.
-
-Outputs on GPIO
-GPIO Pins 12,13,14,11,10,6,5,4 are used corresponding to Output 1,2,3,4,5,6,7,8 respectively.
 
 software pullups are turned on.
 
