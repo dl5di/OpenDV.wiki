@@ -27,6 +27,15 @@ Active goes high when the repeater transmits and for a period afterwards, this p
 
 The four remaining outputs, if supported, can be used to control external hardware, and are accessed from the GUI menu.
 
+If you are using a Raspberry Pi the GPIO pins can be used, please note that you will want to ****compile the repeater binary with the config file appropriate for raspberry pi otherwise the GPIO functionality wont work.**** you will need wiringPi installed and functioning to do this as well. it would be worth the time to review https://github.com/dl5di/OpenDV/blob/master/DStarRepeater/Common/GPIOController.cpp before compiling as well
+
+Inputs on GPIO
+GPIO Pins 8,9,7,0,2 are used corresponding to Input 1,2,3,4,5 respectively.
+
+Outputs on GPIO
+GPIO Pins 12,13,14,11,10,6,5,4 are used corresponding to Output 1,2,3,4,5,6,7,8 respectively.
+
+software pullups are turned on.
 
 #Configuration
 The configuration of the D-Star Repeater is done either via the D-Star Repeater Configuration program, or via a text based script. An area of commonality is the configuration, and the common configuration tabs are presented below.
