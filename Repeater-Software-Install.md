@@ -10,6 +10,8 @@ To update to latest code
     cd ~/OpenDV
     git pull
 
+*note you may need a 'make clean' if upgrading to latest code from a previous compile
+
 ###Compile  - AnalogueRepeater
 
     cd ~/OpenDV/AnalogueRepeater
@@ -30,6 +32,3 @@ To update to latest code
     ./configure
     make
     sudo make install
-
-
-    ## you may need a 'make clean' if upgrading to latest code from a previous compile
