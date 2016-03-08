@@ -1,5 +1,8 @@
 This is an analogue repeater control unit that runs under Windows and Linux. The analogue repeater includes most of the features expected of a repeater logic unit. The analogue repeater is customisable to behave in a number of different ways, and to mimic existing repeater logic units. Further provision is made with the analogue controller to include an external input from a program such as EchoLink or IRLP, or even the Dummy Repeater.
 
+# Software
+https://github.com/dl5di/OpenDV/wiki/Repeater-Software-Install
+
 # Hardware
 If you are using the sound card based repeaters you will need, as well as a PC, you'll also need a Velleman K8055 USB control board, or a URI USB combined audio card and ports, or a serial port, which handles all of the interfacing to the outside world, apart from the audio (except the URI USB). A serial port, real or virtual may also be used by the software to interface the analogue repeater to external programs or hardware. 
 
