@@ -1,8 +1,8 @@
 This documents the install of the ircDDBGateway application, this page is a work in progress please provide feedback or issues to the yahoo group. 
 
-* [Windows Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation/_edit#binary-for-windows32)
-* [Linux Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation/_edit#binary-for-linux)
-* [raspberryPi Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation/_edit#raspberrypi)
+* [Windows Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#binary-for-windows32)
+* [Linux Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#binary-for-linux)
+* [raspberryPi Install](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#raspberrypi)
 * [Development Builds](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#linux-compile-instructions)
 
 ## Binary for Windows32
