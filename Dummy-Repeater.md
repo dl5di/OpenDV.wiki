@@ -11,6 +11,9 @@ A log of actions and errors is to be found in the file DummyRepeater-YYYY-MM-DD.
 The program is configured by choosing the Preferences option under the Edit menu entry at the top of the screen.
 It is possible to control the transmit and receive functions of the Dummy Repeater from external interfaces, these are the same ones that are supported by the Analogue Repeater, albeit simplified. This is controlled by the Controller tab of the preferences detailed below.
 
+#Software
+https://github.com/dl5di/OpenDV/wiki/Repeater-Software-Install
+
 ###The Callsign Tab
 This is where your callsign should be entered, the Callsign includes both parts of your callsign, the eight character main part and the four character extension.
 
