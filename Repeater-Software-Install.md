@@ -15,10 +15,12 @@ You also want to check out the [ircddbgateway install page](https://github.com/d
 
 ###Compile  - AnalogueRepeater
 
-Change Options if needed
+Change Options if needed rpi example shown only
 
     cp settings_raspbian_armhf_pi2.mk settings.mk
+
 or
+
     cp settings_raspbian_armhf_pi.mk settings.mk
 
     cd ~/OpenDV/AnalogueRepeater
@@ -34,10 +36,12 @@ or
 
 ###Compile  - DummyRepeater
 
-Change Options if needed
+Change Options if needed rpi example shown only
 
     cp settings_raspbian_armhf_pi2.mk settings.mk
+
 or
+
     cp settings_raspbian_armhf_pi.mk settings.mk
 
     cd ~/OpenDV/DummyRepeater
