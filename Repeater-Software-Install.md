@@ -11,6 +11,7 @@ To update to latest code
     git pull
 
 *note you may need a 'make clean' if upgrading to latest code from a previous compile
+You also want to check out the [ircddbgateway install page](https://github.com/dl5di/OpenDV/wiki/ircDDB-Gateway-Installation#linux-compile-instructions) and make sure you have installed all the required includes/development files.
 
 ###Compile  - AnalogueRepeater
 
