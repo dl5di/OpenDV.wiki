@@ -79,7 +79,7 @@ you need to enter the following command in addition:
 
 ## Linux compile instructions
 
-The instructions assume a fresh install and has packages for source code building the dev packages. Only the rPi has pre-built binary's at this time otherwise you get to build some code!
+The instructions assume a fresh install and has packages for source code building the dev packages. Building from source will get the latest version but also assumes you know what your up to. This is two sections getting the required build elements and then getting the source and compiling it.
 
 ### debian-jesse and ubuntu 14/15
 
@@ -87,7 +87,7 @@ The instructions assume a fresh install and has packages for source code buildin
     sudo apt-get upgrade 
     sudo apt-get install git build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig
 
-legacy documentation wx2.8 dev
+legacy documentation wx2.8 dev - dont use this typically no longer supported.
 
     cd /tmp
     wget http://ftp.debian.org/debian/pool/main/w/wxwidgets2.8/libwxgtk2.8-dev_2.8.12.1%2bdfsg2-2_amd64.deb
@@ -108,11 +108,9 @@ legacy documentation wx2.8 dev
 
 ### centos 7
 
-work in progress KRK
+work in progress KRK (not fully tested)
 
-rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-5.noarch.rpm
-
-
+    rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-5.noarch.rpm
     sudo yum install git gcc-c++ libusb-devel.x86_64
 
 ### fedora 23
@@ -129,7 +127,7 @@ build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation prov
     sudo apt-get upgrade 
     sudo apt-get install build-essential libwxgtk3.0-dev portaudio19-dev libusb-1.0-0-dev chkconfig python-serial wiringPi
 
-## Development - Build Code from Source
+## Source Code - Build Code from Source
 
 To pull for the first time
 
