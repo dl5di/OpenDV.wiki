@@ -147,10 +147,3 @@ Compile
     sudo make install
 
     ## you may need a 'make clean' if upgrading to latest code from a previous compile
-
-Change Options if needed -LEGACY REMOVE 3/2016
-
-    cp settings_raspbian_armhf_pi2.mk settings.mk
-or
-
-    cp settings_raspbian_armhf_pi.mk settings.mk
