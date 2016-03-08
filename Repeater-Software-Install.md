@@ -15,8 +15,13 @@ You also want to check out the [ircddbgateway install page](https://github.com/d
 
 ###Compile  - AnalogueRepeater
 
+Change Options if needed
+
+    cp settings_raspbian_armhf_pi2.mk settings.mk
+or
+    cp settings_raspbian_armhf_pi.mk settings.mk
+
     cd ~/OpenDV/AnalogueRepeater
-    ./configure
     make
     sudo make install
 
@@ -29,7 +34,12 @@ You also want to check out the [ircddbgateway install page](https://github.com/d
 
 ###Compile  - DummyRepeater
 
+Change Options if needed
+
+    cp settings_raspbian_armhf_pi2.mk settings.mk
+or
+    cp settings_raspbian_armhf_pi.mk settings.mk
+
     cd ~/OpenDV/DummyRepeater
-    ./configure
     make
     sudo make install
