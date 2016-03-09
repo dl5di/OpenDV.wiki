@@ -21,6 +21,7 @@ All of the pcrepeater software will support the following in its configure scrip
 ###Compile  - AnalogueRepeater
 
     cd ~/OpenDV/AnalogueRepeater
+    ./configure
     make
     sudo make install
 
