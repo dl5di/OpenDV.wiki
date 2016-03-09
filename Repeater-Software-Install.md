@@ -19,10 +19,6 @@ You also want to check out the [ircddbgateway install page](https://github.com/d
     make
     sudo make install
 
-Change Options if needed, rpi example shown only
-
-    cp settings_raspbian_armhf_pi2.mk settings.mk
-    cp settings_raspbian_armhf_pi.mk settings.mk
 
 ###Compile  - DStarRepeater
 
@@ -35,11 +31,6 @@ Change Options if needed, rpi example shown only
 
 
     cd ~/OpenDV/DummyRepeater
+    ./configure
     make
     sudo make install
-
-
-Change Options if needed, rpi example shown only
-
-    cp settings_raspbian_armhf_pi2.mk settings.mk
-    cp settings_raspbian_armhf_pi.mk settings.mk
