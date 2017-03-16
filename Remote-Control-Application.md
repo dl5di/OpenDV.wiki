@@ -8,7 +8,17 @@ On a repeater panel, all of the DExtra, DCS, and D-Plus links are displayed, alo
 The list of reflectors and repeaters used by the application are held in exactly the same locations as used by the gateway, and the same system of overriding the contents of these files also applies here. On a STARnet Digital group panel the users on the particular STARnet Digital group are listed along with the value of their user timeout if active. To the right of the user list, is a Refresh button, information about the logoff callsign, group timer, and a button to Logoff All of the groups users. The purpose of this latter button is obvious. It is also possible to log off individual users of the group by left clicking on the user in the list to highlight them, and then right clicking the mouse to get the user
 popup menu. From this menu you can choose the Logoff option, which will log that user off the group.
 
-There is a command line version of the program on Linux called remotecontrold, the GUI program saves the port, address, and password in a file named '~/.Remote Control'.  This tool can perform link and unlink operations as well as drop a STARnet Digital user. 
+There is a command line version of the program on Linux called remotecontrold, the GUI program saves the port, address, and password in a file named '~/.Remote Control'.  This tool can perform link and unlink operations as well as drop STARnet Digital users. This could be used as a cron command to link and unlink at designated times.
+
+**remotecontrold R3PEAT_B link never REF001C**
+**remotecontrold R3PEAT_B unlink**
+**remotecontrold STN090_B drop all**
+**remotecontrold STN090_B drop W1AW **
+
+Contents of ~/.Remote Control are as follows (use your port and password)
+>address=127.0.0.1
+>port=50197
+>password=s3cr3t
 
 # ircDDB remote for android and iphone
 
