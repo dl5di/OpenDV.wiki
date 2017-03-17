@@ -10,10 +10,12 @@ popup menu. From this menu you can choose the Logoff option, which will log that
 
 There is a command line version of the program on Linux called remotecontrold, the GUI program saves the port, address, and password in a file named '~/.Remote Control'.  This tool can perform link and unlink operations as well as drop STARnet Digital users. This could be used as a cron command to link and unlink at designated times.
 
-**remotecontrold R3PEAT_B link never REF001C**  
+**remotecontrold R3PEAT_B link never REF001_C**  
 **remotecontrold R3PEAT_B unlink**  
 **remotecontrold STN090_B drop all**  
 **remotecontrold STN090_B drop W1AW**
+
+Callsigns are 8 characters, the underscore represents a space, the module ID must be at the 8th position, so pad with spaces (underscores) to put the module ID in the 8th position.
 
 Contents of ~/.Remote Control are as follows (use your port and password)
 >address=127.0.0.1  
