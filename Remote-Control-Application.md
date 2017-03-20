@@ -24,6 +24,9 @@ Contents of ~/.Remote Control are as follows (use your port and password)
 
 # ircDDB remote for android and iphone
 
+https://itunes.apple.com/us/app/ircddb-remote/id930678750  
+https://play.google.com/store/apps/details?id=com.pd7l.ircddbremote
+
 # SysOP SSH/VNC remote access tips
 
 https://help.ubuntu.com/community/SSH/OpenSSH/Configuring
