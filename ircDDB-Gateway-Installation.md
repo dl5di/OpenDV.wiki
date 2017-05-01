@@ -108,6 +108,8 @@ legacy documentation wx2.8 dev - dont use this typically no longer supported.
 
 ### centos 7
 
+work in progress KRK (not fully tested)
+
     wget http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-9.noarch.rpm
     rpm -ivh epel-release-7-9.noarch.rpm
     sudo yum install git gcc-c++ libusb-devel.x86_64
