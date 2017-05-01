@@ -108,7 +108,7 @@ legacy documentation wx2.8 dev - dont use this typically no longer supported.
 
 ### centos 7
 
-work in progress KRK (not fully tested)
+Install developer tools
 
     wget http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-9.noarch.rpm
     rpm -ivh epel-release-7-9.noarch.rpm
@@ -128,7 +128,7 @@ Extract to: ~/src
     ../configure
     make
     sudo make install
-
+    sudo ldconfig -v /usr/local/lib
 
 ### fedora 23
 
