@@ -1,6 +1,6 @@
-If you want others to be able to link inbound to your system, you will need to configure your router to "port forward" certain ports to the PC that is running the gateway application.  While  routers use different terminology and configuration procedures, the concept is similar for all of them. Check out www.portforward.com for info on how to set up portforwarding on your particular router.
+If you want others to be able to link inbound to your system, you will need to configure your router to "port forward" certain ports to the PC that is running the gateway application. While routers use different terminology and configuration procedures, the concept is similar for all of them. Check out www.portforward.com for info on how to setup port forwarding on your particular router.
 
-The DCS and DExtra ports ate only used if DCS_LINK or DEXTRA_LINK are enabled, otherwise it is not used. The Remote Control protocol is disabled by default and does not have a default port number. If the Remote Control protocol is used then the appropriate port number will have to be opened on the firewall/router.
+The DCS and DExtra ports are only used if DCS_LINK or DEXTRA_LINK are enabled, otherwise they are not used. The Remote Control protocol is disabled by default and does not have a default port number. If the Remote Control protocol is used then the appropriate port number will have to be opened on the firewall/router.
 
 Most people will only need to port forward a small subset, typically:
 
