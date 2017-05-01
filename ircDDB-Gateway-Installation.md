@@ -108,16 +108,28 @@ legacy documentation wx2.8 dev - dont use this typically no longer supported.
 
 ### centos 7
 
-work in progress KRK (not fully tested)
-
-    rpm -Uvh http://download.fedoraproject.org/pub/epel/6/i386/epel-release-6-5.noarch.rpm
+    wget http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-9.noarch.rpm
+    rpm -ivh epel-release-7-9.noarch.rpm
     sudo yum install git gcc-c++ libusb-devel.x86_64
+
+Build and install a stable release of wxWidgets v3.0.x.
+See instructions: https://wiki.wxwidgets.org/Compiling_and_getting_started
+Download from here: http://www.wxwidgets.org/downloads/
+Extract to: ~/src
+
+    cd ~/src/wxWidgets-3.0.2
+    mkdir gtk-build
+    cd gtk-build
+    ../configure
+    make
+    sudo make install
+
 
 ### fedora 23
 
     sudo dnf install gcc-c++ portaudio-devel.x86_64 libusb-devel.x86_64 wxGTK3-devel.x86_64
 
-build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation provided a silly work around for now
+build fails because of a call to /usr/lib/rpm/redhat/ - needs investigation provided a silly workaround for now
 
     mkdir /usr/lib/rpm/redhat/ && touch /usr/lib/rpm/redhat/redhat-hardened-ld
 
