@@ -113,8 +113,11 @@ legacy documentation wx2.8 dev - dont use this typically no longer supported.
     sudo yum install git gcc-c++ libusb-devel.x86_64
 
 Build and install a stable release of wxWidgets v3.0.x.
-See instructions: https://wiki.wxwidgets.org/Compiling_and_getting_started
-Download from here: http://www.wxwidgets.org/downloads/
+
+See instructions: [https://wiki.wxwidgets.org/Compiling_and_getting_started](https://wiki.wxwidgets.org/Compiling_and_getting_started)
+
+Download from here: [http://www.wxwidgets.org/downloads/](http://www.wxwidgets.org/downloads/)
+
 Extract to: ~/src
 
     cd ~/src/wxWidgets-3.0.2
