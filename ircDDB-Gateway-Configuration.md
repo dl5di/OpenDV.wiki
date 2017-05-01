@@ -1,9 +1,9 @@
 # Configuration of ircDDBGateway Settings
 
 ## Firewall settings
-To properly use the ircDDBGateway for a repeater or inbound traffic you will need to have your system available to the internet please use the following link. If your a user (outbound only connecting) then just make sure outbound traffic is unrestricted or review the following.
+To properly use the ircDDBGateway for a repeater or inbound traffic, you will need to have your system available to the internet; please use the following link. If you're a user (outbound only connecting) then just make sure outbound traffic is unrestricted or review the following link.
 
-* [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Fowarding)
+* [Update Firewall Ports](https://github.com/dl5di/OpenDV/wiki/Firewall-Port-Forwarding)
 
 ## Call Routing Registration
 In order to use the ircDDB Gateway or StarNET Server fully, the users and repeater need to be registered with, and logged into, a [Call Routing](https://github.com/dl5di/OpenDV/wiki/Call-Routing) network. Audio routing via CCS is available to all gateways and has no restrictions on its use. If you want use of the older DPlus reflectors your users will also need to have registration on the USTrust system, there is no registration for ircDDB repeaters on the older G2 USTrust databases.
